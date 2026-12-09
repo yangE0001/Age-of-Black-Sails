@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d0d">
+<title>AGE OF BLACK SAILS</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="masthead shell">
+  <a class="brand" href="#home" data-go="home"><span class="rose">✧</span><span>AGE OF BLACK SAILS</span></a>
+  <nav class="nav" aria-label="주 메뉴"><button data-go="home">WORLD</button><button data-go="home" data-scroll="atlas">ATLAS</button><button data-go="caribbean">CARIBBEAN</button><button data-go="downloads">LOREBOOK</button><button data-go="admin">관리</button></nav>
+</header>
+<main>
+<p id="load-error" class="shell" role="alert" hidden>설정 자료를 불러오지 못했습니다. 페이지를 새로고침하거나 웹 서버에서 열어 주세요.</p>
+<div id="home" class="page">
+  <section class="cover-hero" aria-label="폭풍 속 검은 돛의 시대">
+    <img class="cover-image" src="assets/world-cover.webp" alt="폭풍 치는 밤바다의 검은 돛과 달빛, 촛불과 나침반과 해도가 놓인 책상">
+    <h1 class="cover-mobile-title">AGE OF<br><em>BLACK SAILS</em></h1>
+    <button class="cover-scroll" data-scroll="overview">세계관 펼쳐보기 <span aria-hidden="true">✧</span></button>
+  </section>
+  <section class="overview" id="overview"><div class="shell"><article class="folio texture">
+    <div class="section-head reveal"><span class="small-label">The world · 세계관 개요</span><h2>AGE OF BLACK SAILS</h2><div class="rule"></div></div>
+    <div class="lore-prose">
+      <p class="reveal">거대한 제국들은 바다를 사이에 두고 패권과 무역로를 다투고, 상선들은 대륙과 대륙 사이로 막대한 부를 실어 나른다. 제국의 법과 해군력이 미치지 못하는 바다에서는 해적과 밀수업자들이 번성한다.</p>
+      <p class="reveal">배는 여전히 바람과 돛에 의지해 항해하고, 전쟁은 강철과 화약, 대포로 치러진다. 대양을 건너는 데에는 수개월이 걸리며, 바다를 지배한다는 것은 곧 무역과 전쟁, 그리고 제국의 운명을 지배한다는 뜻이기도 하다.</p>
+      <p class="reveal">그러나 이 세계가 인간만의 것은 아니다. 세이렌을 비롯한 비인간 종족과 기이한 생물들이 인간과 같은 세계에 살아가며, 귀신 들린 바다와 저주, 불가사의한 현상에 관한 오래된 이야기들 가운데 일부는 실제다. 인간은 수세기 동안 이러한 존재와 현상을 두려워하고 숭배하며, 사냥하고 이용하는 법을 배워왔다.</p>
+      <p class="reveal">그럼에도 세계는 아직 완전히 알려지지 않았다. 주요 문명권 사이에는 오래된 항로와 교역망이 형성되어 있지만, 모든 바다와 육지가 정확히 측량된 것은 아니다. 지도에는 여전히 불완전한 해안선과 이름 없는 섬, 탐사되지 않은 땅이 남아 있고, 알려진 세계 너머에 무엇이 있는지는 누구도 확신하지 못한다. 오늘날의 지도는 인간이 지금까지 알아낸 것을 담은 기록일 뿐이다.</p>
+      <p class="lore-ending reveal"><strong>그리하여, 대항해의 시대가 도래했다.</strong></p>
+    </div>
+  </article></div></section>
+  <section class="atlas-section shell" id="atlas"><div class="section-head"><span class="small-label">The atlas · 세계 지도</span><h2>알려진 세계</h2><div class="rule"></div><p class="lede">나라를 누르면 그 나라만 크게 확대되고, 카리브해를 누르면 섬과 해역이 보이는 지도로 들어간다.</p></div>
+    <div class="atlas-frame"><div class="map-stage" aria-label="세계 지도"><img src="assets/world-map.jpg" alt="발렌, 카리브해, 실바렌, 알비온, 보레뉴, 네바도, 에스파다와 아슈카리가 표시된 세계 지도">
+      <button class="hotspot valen" data-country="valen" aria-label="발렌 확대하기">발렌</button><button class="hotspot silvaren" data-country="silvaren" aria-label="실바렌 확대하기">실바렌</button><button class="hotspot albion" data-country="albion" aria-label="알비온 확대하기">알비온</button><button class="hotspot boregne" data-country="boregne" aria-label="보레뉴 확대하기">보레뉴</button><button class="hotspot espada" data-country="espada" aria-label="에스파다 확대하기">에스파다</button><button class="hotspot nevado" data-country="nevado" aria-label="네바도 확대하기">네바도</button><button class="hotspot ashkari" data-country="ashkari" aria-label="아슈카리 확대하기">아슈카리</button><button class="hotspot caribbean" data-go="caribbean" aria-label="카리브해 확대하기">카리브해 확대</button>
+    </div></div><div class="mobile-locations" aria-label="모바일 나라 선택"><button data-country="valen">발렌</button><button data-country="silvaren">실바렌</button><button data-country="albion">알비온</button><button data-country="boregne">보레뉴</button><button data-country="nevado">네바도</button><button data-country="espada">에스파다</button><button data-country="ashkari">아슈카리</button></div><div class="map-hint"><span>지도 위 나라와 해역에 마우스를 올려 보세요. 모바일에서는 카리브해를 탭하거나 아래에서 나라를 선택하세요.</span><span>✧  Explore the known world</span></div>
+  </section>
+</div>
+<section class="view" id="caribbean"><div class="shell"><div class="crumb"><button data-zoom-out>세계 지도로 돌아가기</button> / <b>카리브해</b></div><button class="zoom-out" data-zoom-out>〈 세계지도로 줌아웃</button><span class="small-label">The heart of the age</span><h1 class="view-title">THE <em>CARIBBEAN</em> SEA</h1><p class="view-sub">제국의 통제력이 약해지는 바다. 해역은 해적 세력으로, 어느 섬이든 토르투가와 길드 안내로 이어진다.</p>
+  <div class="sea-map" aria-label="카리브해 확대 지도"><div class="sea-image"></div><button class="sea-zone" data-go="factions"><span><strong>Caribbean Sea</strong><small>해역 탐색 · 해적 세력 보기</small></span></button><button class="island a" data-go="islands">토르투가</button><button class="island b" data-go="islands">서쪽 섬들</button><button class="island c" data-go="islands">남쪽 섬들</button></div><p class="sea-note">✦ 섬 표시는 화면 동선을 확인하기 위한 목업용 위치입니다. 실제 섬 좌표는 최종 지도 기준으로 맞춥니다.</p>
+</div></section>
+<section class="view" id="factions"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <b>해적 세력</b></div><span class="small-label">Flags of the Caribbean</span><h1 class="view-title">PIRATE <em>FACTIONS</em></h1><p class="view-sub">깃발과 한 문장으로 훑고, 원하는 세력을 눌러 상세로 들어가는 세로 목록.</p><div class="list-paper texture"><p class="note">The sea remembers every flag it has swallowed.</p><div id="faction-list"></div><p class="note" style="margin:30px 0 0;font-size:14px">※ 공식 문양 준비 중입니다. 실제 졸리로저는 완성된 이미지로 교체합니다.</p></div></div></section>
+<section class="view" id="islands"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <b>섬과 길드</b></div><span class="small-label">The islands · 항구와 조직</span><h1 class="view-title">TORTUGA <em>&amp; GUILDS</em></h1><p class="view-sub">카리브해의 섬을 누르면 이 목차가 열린다. 토르투가와 항구에 얽힌 조직을 한눈에 찾는 페이지.</p><div class="list-paper texture"><p class="note">At the docks, everything has a price.</p><button class="list-row" data-detail="tortuga"><span class="flag gold"><span class="mark">⚓</span></span><span class="row-body"><strong>Tortuga · 토르투가</strong><span>해적과 밀수업자, 사냥꾼이 드나드는 무법의 자유항.</span></span><span class="row-end">항구 보기</span></button><button class="list-row" data-detail="hunter"><span class="flag guild"><span class="mark">✥</span></span><span class="row-body"><strong>Hunters' Guild · 해양 사냥꾼 길드</strong><span>해양 사냥과 거래를 중심으로 움직이는 조직.</span></span><span class="row-end">길드 보기</span></button><button class="list-row" data-detail="ledger"><span class="flag grey"><span class="mark">✒</span></span><span class="row-body"><strong>Salt Ledger · 소금장부</strong><span>토르투가에서 활동하는 길드. 상세 소개 자리.</span></span><span class="row-end">길드 보기</span></button></div></div></section>
+<section class="view" id="country"><div class="shell"><div class="crumb"><button data-zoom-out>세계 지도로 돌아가기</button> / <b id="country-crumb">나라</b></div><button class="zoom-out" data-zoom-out>〈 세계지도로 줌아웃</button><span class="small-label">A closer look · 국가 확대</span><h1 class="view-title" id="country-title"></h1><div class="country-layout"><div class="country-frame"><div class="country-map" id="country-map" role="img" aria-label="선택한 나라 확대 지도"></div><div class="city-atlas" id="albion-city-atlas" hidden><img src="assets/albion-city-map.webp" alt="알비온의 본토 지도와 일곱 도시" width="1122" height="1402" decoding="async"><div id="city-hotspots"></div></div><div class="country-label"><span>SELECTED COUNTRY · 선택한 나라</span><strong id="country-map-label"></strong></div></div><aside class="country-summary texture" id="country-summary" aria-label="국가 간략 소개"><span class="small-label">COUNTRY · 나라 소개</span><div class="country-summary-head"><img id="country-summary-flag" class="country-summary-flag" alt="알비온 국기" hidden><h2 id="country-summary-title"></h2></div><p id="country-summary-text"></p><div id="city-directory" hidden><h3>주요 도시</h3><nav id="city-links" aria-label="알비온 주요 도시"></nav></div><button id="nation-page-button" class="nation-link">국가 상세 보기</button></aside></div><p class="sea-note">도시 이름이나 표식을 누르면 해당 지역의 기록을 읽을 수 있습니다.</p></div></section>
+<section class="view" id="nation-detail"><div class="nation-cover"><img id="nation-cover-image" alt="국가 표지"></div><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button id="back-country">국가 확대</button> / <b id="nation-crumb">국가 상세</b></div><div id="generic-nation"><span class="small-label">The nations · 국가 상세</span><h1 class="view-title" id="nation-title"></h1><p class="view-sub" id="nation-subtitle"></p><article class="nation-sheet texture"><span class="small-label">COUNTRY PROFILE · 국가 소개</span><h2 id="nation-sheet-title"></h2><section><h3>기본 정보</h3><p id="nation-sheet-text"></p></section><section class="nation-placeholder"><h3>주요 대외관계</h3><p>이 나라의 대외관계가 들어갈 자리입니다.</p></section><p class="nation-placeholder">나라별 핵심 주제와 나머지 설정은 각각 별도 페이지로 연결됩니다.</p></article></div>
+<div id="albion-nation" class="albion-profile" hidden>
+  <div class="albion-hero"><div class="albion-heading"><span class="small-label">THE NATIONS · 알비온 제국</span><h1>ALBION <em>EMPIRE</em></h1><p class="albion-lead">현시대의 대표적인 해양제국이자 최상위권 해군 강국. 바다를 통해 번영하고, 바다를 통해 스스로를 증명한다.</p><div class="albion-motto">Through the Seas, a Greater Albion.<small>바다를 넘어, 더 위대한 알비온으로.</small></div></div><figure class="albion-banner"><img src="assets/albion-flag.webp" alt="알비온 제국의 국기: 남색 바탕에 금빛 왕관을 쓴 사자와 북극성"><figcaption>THE FLAG OF ALBION</figcaption></figure></div>
+  <dl class="albion-facts"><div><dt>수도</dt><dd>노바 알비온</dd></div><div><dt>통치자</dt><dd>에드먼드 3세</dd></div><div><dt>통치 가문</dt><dd>드레이크스톤 황가</dd></div><div><dt>화폐</dt><dd>폴라리스 · 아르젠 · 마크</dd></div></dl>
+  <section aria-labelledby="albion-features-title"><div class="albion-section-head"><div><span class="small-label">START HERE · 먼저 읽기</span><h2 id="albion-features-title">알비온을 이해하는 세 갈래</h2></div><p>세계관 전체를 외우기 전에, 이 나라가 바다를 어떻게 움직이는지부터 훑어보자.</p></div><div class="albion-feature-grid">
+    <button class="albion-feature" data-albion-topic="history"><span class="small-label">HISTORY & FOREIGN RELATIONS</span><h3>바다의 패권</h3><p>150년에 걸친 항로 개척과 에스파다와의 경쟁. 약 50년 전, 해상질서의 주도권이 바뀌었다.</p><span>관련 기록 열기</span></button>
+    <button class="albion-feature" data-albion-topic="military"><span class="small-label">MILITARY & ALCHEMY</span><h3>왕립 해군과 연금술</h3><p>함대와 조선소, 연금술 연구가 제국의 항구와 무역로를 지탱한다.</p><span>관련 기록 열기</span></button>
+    <button class="albion-feature" data-albion-topic="government"><span class="small-label">GOVERNMENT & LAW</span><h3>황권과 동의</h3><p>황제의 권력과 위탄회의 동의, 법과 관습의 균형으로 제국을 다스린다.</p><span>관련 기록 열기</span></button>
+  </div></section>
+  <div class="albion-archive"><aside class="albion-index" aria-label="알비온 자료 목차"><span class="small-label">THE ARCHIVE · 자료 목차</span>
+    <button data-albion-scroll="albion-basic">기본 정보</button><button data-albion-scroll="albion-foreign">대외관계</button><button data-albion-topic="realm">지리와 도시</button><button data-albion-topic="history">역사</button><button data-albion-topic="government">정치와 통치</button><button data-albion-topic="society">사회와 제도</button><button data-albion-topic="culture">문화와 생활</button><button data-albion-topic="faith">종교와 신앙</button><button data-albion-topic="commerce">경제와 화폐</button><button data-albion-topic="military">군사와 해상 활동</button><button data-albion-topic="law">법과 치안</button><button data-albion-topic="alchemy">연금술과 초자연</button><button data-albion-topic="peoples">종족과 생태</button>
+  </aside><article class="albion-overview-paper texture"><span class="small-label">THE NATIONAL RECORD · 국가 기록</span><h2>알비온 제국</h2>
+    <section class="albion-core archive-text" id="albion-basic"><h3>기본 정보</h3><div class="record-note">
+<p>현시대의 대표적인 해양제국이자 최상위권 해군 강국.</p>
+<blockquote>
+<p>Through the Seas, a Greater Albion. 바다를 넘어, 더 위대한 알비온으로.</p>
+</blockquote>
+</div>
+<div class="record-note">
+<p><b>한 줄 요약</b>: 해군이 곧 국력인 제국, 바다를 통해 번영하고 바다를 통해 스스로를 증명한다.</p>
+<p><b>키워드</b>: 해양제국 / 왕립 해군 / 위탄회 / 팔라디아 / 귀항제</p>
+<blockquote>
+<p>“알비온의 국경은 해안에서 끝나지 않는다.”</p>
+</blockquote>
+</div>
+<div class="archive-table"><table>
+<thead>
+<tr class="header">
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>정식 국호</td>
+<td>알비온 제국 (Albion Empire)</td>
+</tr>
+<tr class="even">
+<td>통칭</td>
+<td>알비온 (Albion)</td>
+</tr>
+<tr class="odd">
+<td>수도</td>
+<td>노바 알비온 (Nova Albion)</td>
+</tr>
+<tr class="even">
+<td>공용어</td>
+<td>알비온어</td>
+</tr>
+<tr class="odd">
+<td>국가적 위상</td>
+<td>대표적인 해양제국 / 최상위권 해군 강국</td>
+</tr>
+<tr class="even">
+<td>통치 가문</td>
+<td>드레이크스톤 황가 (House of Drakestone)</td>
+</tr>
+<tr class="odd">
+<td>통치자</td>
+<td>에드먼드 3세 (Emperor Edmund III)</td>
+</tr>
+<tr class="even">
+<td>건국황제</td>
+<td>로데릭 1세 (Roderic I)</td>
+</tr>
+<tr class="odd">
+<td>화폐</td>
+<td>폴라리스(Polaris) / 아르젠(Argen) / 마크(Mark)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="basic-s1">국가 상징</h3>
+<figure class="archive-photo">
+<img data-plate="5ea98a10815cb09f" alt="국가 상징" loading="lazy" decoding="async">
+</figure>
+</section><section class="albion-core archive-text" id="albion-foreign"><h3>주요 대외관계</h3><figure class="archive-photo">
+<img data-plate="4afb9c448e704286" alt="주요 대외관계" loading="lazy" decoding="async">
+</figure>
+<p><i>카리브해 주요 항로 개략도.</i></p>
+<ul>
+<li><b>실바렌 왕국 | 우호국</b>: 오랫동안 안정적인 외교와 교역 관계를 유지하고 있다. 직접적인 이해충돌이 적으며 실바렌산 약초를 비롯한 교역도 활발하다.</li>
+<li><a class="archive-entry" href="https://app.notion.com/p/42e6daa83b13814ca2d9f432a166e04a" target="_blank" rel="noopener noreferrer">KINGDOM OF ESPADA | 에스파다 왕국</a> · <b>경쟁국</b>: 약 150년 전 대항해의 시작부터 해상무역과 항구를 둘러싸고 경쟁해 온 전통적인 해양 경쟁국이다. 여러 차례의 해상교전과 휴전을 거쳐 약 50년 전 패권이 크게 기울었지만, 에스파다는 황금항로를 지키며 경쟁을 이어가고 있다.</li>
+<li><a class="archive-entry" href="https://app.notion.com/p/42e6daa83b138186b8b0c4801ad37536" target="_blank" rel="noopener noreferrer">ASHUKARI SULTANATE | 아슈카리 술탄국</a> · <b>중립국</b>: 정식 외교와 교역 관계를 유지하지만 해양정책과 문화적 차이로 서로 일정한 거리를 둔다. 직접적인 충돌은 피하며 각자의 영역을 존중하는 관계에 가깝다.</li>
+<li><b>발렌 해상국가 | 중립 교역국이자 해상방위 협정 상대</b>: 알비온은 발렌의 주요 항로를 순찰하고, 발렌은 알비온 군함에 정박·수리·보급을 허용한다. 발렌은 알비온의 경쟁국과도 계속 거래한다. <a class="archive-entry" href="#nation-albion-treaty" data-albion-topic="treaty">알비온–발렌 해상방위협정</a></li>
+</ul>
+</section><div class="albion-readmore"><a href="https://app.notion.com/p/ALBION-EMPIRE-42e6daa83b138177baabc651d2083a20" target="_blank" rel="noopener noreferrer">알비온 노션 원문</a></div>
+  </article></div>
+</div></div></section>
+<section class="view" id="nation-topic"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button id="topic-back-country">알비온 확대</button> / <button id="topic-back-overview">알비온</button> / <b id="topic-crumb">기록</b></div><div class="topic-page-head"><span class="small-label">THE ALBION ARCHIVE · 알비온 자료</span><h1 class="view-title" id="topic-title"></h1><p class="view-sub" id="topic-subtitle" hidden></p></div><div class="albion-archive"><aside class="albion-index" id="topic-index" aria-label="알비온 세부 자료"></aside><article class="albion-overview-paper texture topic-body"><div id="chapter-jump"></div><div id="topic-article" class="archive-text"></div><div class="albion-readmore"><a href="https://app.notion.com/p/ALBION-EMPIRE-42e6daa83b138177baabc651d2083a20" target="_blank" rel="noopener noreferrer">알비온 노션 원문 보기</a></div><button class="topic-back" id="topic-back-bottom">알비온으로 돌아가기</button></article></div></div></section>
+<section class="view" id="detail"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <button id="detail-back">해적 세력</button> / <b id="detail-crumb">상세</b></div><span class="small-label">From the archives</span><div class="detail texture"><div id="detail-flag"></div><div><h2 id="detail-title"></h2><p id="detail-text"></p><p class="disclaimer">상세 기록 준비 중입니다.</p></div></div></div></section>
+<section class="view" id="downloads"><div class="shell"><div class="crumb"><button data-go="home">메인</button> / <b>로어북 다운로드</b></div><span class="small-label">The archives · 로어북</span><h1 class="view-title">LOREBOOK <em>DOWNLOAD</em></h1><p class="view-sub">세계관을 다른 곳에서도 사용할 수 있도록 정리한 로어북을 받는 자리.</p><div class="list-paper texture"><p class="note">Take a copy of the known world with you.</p><div class="download-card"><span class="download-symbol">✧</span><div><h2>AGE OF BLACK SAILS 로어북</h2><p>배포용 파일이 준비되면 형식과 버전을 이곳에 표시합니다.</p><small>배포 준비 중</small></div><button disabled aria-label="로어북은 아직 준비 중">준비 중</button></div></div></div></section>
+<section class="view" id="admin"><div class="shell"><div class="crumb"><button data-go="home">메인</button> / <b>관리자</b></div><span class="small-label">Private desk · 관리자 전용</span><h1 class="view-title">THE <em>ARCHIVE DESK</em></h1><p class="view-sub">관리자 기능은 인증 서버 연결 후 사용할 수 있습니다.</p><div class="admin-layout"><div class="admin-gate"><span class="lock">✥</span><h2>관리자 인증이 필요합니다</h2><p>관리 기능 준비 중입니다.</p></div><div class="admin-generator" aria-label="로어북 생성 화면 예시"><div class="small-label">관리자 전용 도구 · 미리보기</div><h2>로어북 생성</h2><label>출력 이름<input value="AGE OF BLACK SAILS" disabled></label><label>출력 형식<select disabled><option>SillyTavern JSON</option></select></label><div class="generator-actions"><button disabled>로어북 생성</button><span>관리자 인증 연결 후 활성화</span></div></div></div></div></section>
+</main>
+<dialog class="image-viewer" id="image-viewer" aria-label="삽화 확대 보기">
+  <div class="viewer-toolbar"><p id="viewer-caption"></p><div class="viewer-controls"><button id="viewer-zoom-out" type="button" aria-label="축소">−</button><button id="viewer-zoom-in" type="button" aria-label="확대">＋</button><a id="viewer-original" target="_blank" rel="noopener" aria-label="원본 이미지 열기">원본</a><button id="viewer-reset" type="button">맞춤</button><button id="viewer-close" type="button" aria-label="닫기">×</button></div></div>
+  <div class="viewer-stage" id="viewer-stage"><img id="viewer-image" alt=""></div>
+</dialog>
+<footer class="site-foot shell"><span>✧ &nbsp; AGE OF BLACK SAILS</span><span>세계관 설정집</span></footer>
+<script src="js/app.js" type="module"></script>
+</body>
+</html>
