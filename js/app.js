@@ -120,6 +120,10 @@ function show(id,opts={}) {
 document.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();if(el.classList.contains('caribbean')&&el.classList.contains('hotspot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){let stage=el.closest('.map-stage');stage.classList.add('zooming');setTimeout(()=>{stage.classList.remove('zooming');show('caribbean')},550)}else show(el.dataset.go,{scroll:el.dataset.scroll})}));
 document.querySelectorAll('[data-scroll]').forEach(el=>{if(el.dataset.go)return;el.addEventListener('click',()=>document.getElementById(el.dataset.scroll)?.scrollIntoView({behavior:'smooth'}))});
 const factionRecords = {compact:'BLACK FLAG COMPACT',serpents:'CRIMSON SERPENTS',syndicate:'GOLDEN CHAIN',marrow:'IRON MARROW',widows:'SEA WIDOWS',nightfall:'NIGHTFALL',tortuga:'TORTUGA',hunter:'HUNTER',ledger:'THE SALT LEDGER'};
+const factionFlags = {
+  hunter: 'assets/hunters-guild-flag.webp',
+  tortuga: 'assets/tortuga-flag.webp'
+};
 for (const faction of factions) {
   const record = records[recordId(factionRecords[faction.id])];
   const [name, korean] = record.title.split(' | ');
@@ -137,11 +141,12 @@ for (const [id, item] of Object.entries(other)) {
 document.getElementById('faction-list').innerHTML=factions.map(f=>`<button class="list-row" data-detail="${f.id}"><span class="flag ${f.tone}"><span class="mark">${f.mark}</span></span><span class="row-body"><strong>${f.name} · ${f.ko}</strong><span>${f.desc}</span></span><span class="row-end">세력 보기</span></button>`).join('');
 for (const row of document.querySelectorAll('[data-detail]')) {
   const record = records[recordId(factionRecords[row.dataset.detail])];
-  if (!record.plate) continue;
+  const imagePath = factionFlags[row.dataset.detail] || record.plate;
+  if (!imagePath) continue;
   const image = document.createElement('img');
   image.alt = record.title;
   image.loading = 'lazy';
-  image.src = record.plate;
+  image.src = imagePath;
   const flag = row.querySelector('.flag');
   flag.prepend(image);
 }
@@ -158,10 +163,11 @@ document.querySelectorAll('[data-detail]').forEach(button => button.addEventList
   renderProfile(article, key);
   document.querySelector('#detail .shell').append(article);
   const flag = document.querySelector('#detail-flag');
-  if (records[key].plate) {
+  const imagePath = factionFlags[button.dataset.detail] || records[key].plate;
+  if (imagePath) {
     const image = document.createElement('img');
     image.alt = records[key].title;
-    image.src = records[key].plate;
+    image.src = imagePath;
     flag.replaceChildren(image);
   }
 }));
