@@ -1,3 +1,4 @@
+import {renderNation} from './nations.js';
 const response = await fetch('./data/world.json').catch(() => null);
 if (!response?.ok) {
   document.getElementById('load-error').hidden = false;
@@ -15,10 +16,29 @@ function recordId(prefix) {
 function openRecord(key) {
   const record = records[key];
   if (!record) return;
+  const nation = Object.keys(countryNames).find(id => recordId(countryNames[id]) === key);
+  if (nation && nation !== 'albion') return openNationPage(nation);
   document.querySelector('#record h1').textContent = record.title;
   const article = document.querySelector('#record article');
+  article.classList.remove('profile-reader','country-chapter');
   if (record.chapters) renderProfile(article, key);
-  else article.innerHTML = record.html;
+  else if (record.parent && records[record.parent]?.cities) {
+    const owner = records[record.parent];
+    const nav = document.createElement('nav');
+    nav.className = 'albion-index chapter-links';
+    nav.setAttribute('aria-label', owner.title + ' 자료 목차');
+    for (const sibling of owner.chapters) {
+      const link = recordLink(sibling, records[sibling].title);
+      if (sibling === key) link.setAttribute('aria-current','page');
+      nav.append(link);
+    }
+    const paper = document.createElement('div');
+    paper.className = 'albion-overview-paper texture archive-text topic-body';
+    paper.innerHTML = record.html;
+    paper.append(recordLink(record.parent, owner.title.split(' | ').pop() + ' 전체 보기'));
+    article.classList.add('profile-reader','country-chapter');
+    article.replaceChildren(nav, paper);
+  } else article.innerHTML = record.html;
   const parent = document.querySelector('#record-parent');
   parent.hidden = !record.parent;
   if (record.parent) {
@@ -170,7 +190,7 @@ function openCountry(id) {
   flag.alt = country.ko + ' 국기';
   flag.src = isAlbion ? 'assets/albion-flag.webp' : records[recordId(countryNames[id])].plate;
   document.getElementById('country-summary').classList.add('has-flag');
-  if (isAlbion) flag.src = document.querySelector('.albion-banner img').src;
+  if (isAlbion) flag.src = document.querySelector('#albion-nation .albion-banner img').src;
   document.getElementById('country-summary-text').textContent = records[recordId(countryNames[id])]?.summary || country.summary;
   document.getElementById('nation-page-button').textContent = country.ko + ' 상세 보기';
   const map = document.getElementById('country-map');
@@ -225,22 +245,17 @@ function openNationPage(id) {
   if (!country) return;
   selectedCountry = id;
   document.getElementById('nation-crumb').textContent = country.ko;
-  document.getElementById('nation-title').textContent = country.name;
-  document.getElementById('nation-subtitle').textContent = country.ko + ' 국가 상세 페이지';
-  document.getElementById('nation-sheet-title').textContent = country.name + ' · ' + country.ko;
-  document.getElementById('nation-sheet-text').textContent = records[recordId(countryNames[id])]?.summary || country.summary;
-  document.getElementById('generic-nation').hidden = id === 'albion';
   const key = recordId(countryNames[id]);
-  document.querySelector('#generic-nation .nation-sheet').hidden = true;
   const host = document.getElementById('nation-record');
   host.hidden = id === 'albion';
-  if (!host.hidden) renderProfile(host, key);
+  if (!host.hidden) renderNation(host, id, key, records, openRecord, makeZoomable);
   document.getElementById('albion-nation').hidden = id !== 'albion';
   const cover = document.getElementById('nation-cover-image');
   cover.src = nationCoverImages[id];
   cover.alt = country.ko + ' 국가 커버 이미지';
   if (id === 'albion') loadArchiveImages(document.getElementById('albion-nation'));
   show('nation-detail', {route:'nation-' + id});
+  document.title = country.ko + ' · AGE OF BLACK SAILS';
 }
 document.querySelectorAll('[data-country]').forEach(el=>el.addEventListener('click',()=>{let id=el.dataset.country,c=countries[id],stage=document.querySelector('.map-stage');if(el.classList.contains('hotspot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){stage.style.transformOrigin=c.x+'% '+c.y+'%';stage.classList.add('zooming');setTimeout(()=>{stage.classList.remove('zooming');stage.style.transformOrigin='';openCountry(id)},550)}else openCountry(id)}));
 document.getElementById('nation-page-button').addEventListener('click',()=>openNationPage(selectedCountry));
@@ -414,7 +429,7 @@ viewerStage.addEventListener('touchmove', event => {
 }, {passive:false});
 viewerStage.addEventListener('touchend', () => { pinchStart = null; });
 viewerStage.addEventListener('touchcancel', () => { pinchStart = null; });
-makeZoomable(document.querySelector('.albion-banner img'));
+makeZoomable(document.querySelector('#albion-nation .albion-banner img'));
 
 /* Hash routes work on a static host, including returning to a previous page. */
 function restoreRoute() {
