@@ -148,7 +148,7 @@ for (const row of document.querySelectorAll('[data-detail]')) {
   image.loading = 'lazy';
   image.src = imagePath;
   const flag = row.querySelector('.flag');
-  flag.prepend(image);
+  flag.replaceChildren(image);
 }
 document.querySelectorAll('[data-detail]').forEach(el=>el.addEventListener('click',()=>{let id=el.dataset.detail,f=factions.find(x=>x.id===id)||other[id];previous=other[id]?'islands':'factions';document.getElementById('detail-back').textContent=previous==='islands'?'섬과 길드':'해적 세력';document.getElementById('detail-crumb').textContent=f.ko||f.name;document.getElementById('detail-flag').innerHTML=`<div class="flag ${f.tone}"><span class="mark">${f.mark}</span></div>`;document.getElementById('detail-title').textContent=f.name+(f.ko?' · '+f.ko:'');document.getElementById('detail-text').textContent=f.detail;show('detail',{route:'detail-'+id})}));
 document.getElementById('detail-back').addEventListener('click',()=>show(previous));
