@@ -6,91 +6,21 @@ if (!response?.ok) {
 const data = await response.json();
 const {countries, factions, other, albionTopics, archivePlates} = data;
 const nationCoverImages = data.covers;
-const records = await fetch('./data/records.json').then(r => r.json());
-const rootRecord = '38b6daa83b13803f80d9c65428138e43';
-const countryNames = {albion:'ALBION EMPIRE',espada:'KINGDOM OF ESPADA',valen:'VALEN MARITIME',boregne:'ROYAUME DE',ashkari:'ASHUKARI SULTANATE',nevado:'GRAND DUCHY',silvaren:'SILVAREN |'};
-function recordId(prefix) {
-  return Object.keys(records).find(key => records[key].title.startsWith(prefix));
-}
-function openRecord(key) {
-  const record = records[key];
-  if (!record) return;
-  document.querySelector('#record h1').textContent = record.title;
-  document.querySelector('#record article').innerHTML = record.html;
-  show('record', {route:'record-' + key});
-}
-function recordLink(key, label) {
-  const link = document.createElement('a');
-  link.className = 'nation-link';
-  link.href = '#record-' + key;
-  link.textContent = label;
-  return link;
-}
-document.querySelector('#overview .folio').append(recordLink(rootRecord, '세계관 설정집 전체 보기'));
-document.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#record-"]');
-  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  event.preventDefault();
-  openRecord(link.hash.slice(8));
-});
 
 const pageIds=['home','caribbean','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
-pageIds.push('record');
-history.scrollRestoration = 'manual';
-function savePosition() {
-  history.replaceState({...history.state, y:window.scrollY}, '');
-}
-window.addEventListener('pagehide', savePosition);
-document.addEventListener('visibilitychange', () => { if (document.hidden) savePosition(); });
-let currentEntry = location.href;
-const positions = new Map();
-const routePositions = new Map();
-let departing = null;
-document.addEventListener('click', () => {
-  departing = {url:location.href, y:scrollY};
-}, true);
-window.addEventListener('scroll', () => {
-  if (currentEntry === location.href) positions.set(history.state?.entry, scrollY);
-}, {passive:true});
-if (!history.state?.entry) history.replaceState({...history.state,entry:crypto.randomUUID()}, '');
 function show(id,opts={}) {
   const route = opts.route || (opts.scroll === 'atlas' ? 'atlas' : id);
   if (!restoringRoute && location.hash !== '#' + route) {
-    const y = departing?.url === location.href ? departing.y : scrollY;
-    history.replaceState({...history.state,y}, '');
-    positions.set(history.state.entry,y);
-    routePositions.set(location.hash || '#home',y);
-    history.pushState({entry:crypto.randomUUID()}, '', '#' + route);
+    history.pushState(null, '', '#' + route);
   }
-  currentEntry = location.href;
-  for (const key of pageIds) {
-    const el = document.getElementById(key);
-    el.classList.toggle('active', key === id);
-    if (key === 'home') el.style.display = id === 'home' ? '' : 'none';
-  }
-  const saved = restoringRoute ? positions.get(history.state?.entry) ?? history.state?.y : routePositions.get('#' + route);
-  departing = null;
-  if (saved == null && opts.scroll) document.getElementById(opts.scroll)?.scrollIntoView({behavior:'instant'});
-  else window.scrollTo({top:saved ?? 0, behavior:'instant'});
-  document.title = (document.querySelector('#'+id+' .view-title')?.textContent || 'AGE OF BLACK SAILS');
-}
+for(const key of pageIds){const el=document.getElementById(key);el.classList.toggle('active',key===id);if(key==='home')el.style.display=id==='home'?'':'none'}window.scrollTo({top:0,behavior:'instant'});if(id==='home'&&opts.scroll)setTimeout(()=>document.getElementById(opts.scroll)?.scrollIntoView({behavior:'smooth'}),60);document.title=(id==='home'?'AGE OF BLACK SAILS':(document.querySelector('#'+id+' .view-title')?.textContent||'AGE OF BLACK SAILS'))+' · AGE OF BLACK SAILS'}
 document.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();if(el.classList.contains('caribbean')&&el.classList.contains('hotspot')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){let stage=el.closest('.map-stage');stage.classList.add('zooming');setTimeout(()=>{stage.classList.remove('zooming');show('caribbean')},550)}else show(el.dataset.go,{scroll:el.dataset.scroll})}));
 document.querySelectorAll('[data-scroll]').forEach(el=>{if(el.dataset.go)return;el.addEventListener('click',()=>document.getElementById(el.dataset.scroll)?.scrollIntoView({behavior:'smooth'}))});
 document.getElementById('faction-list').innerHTML=factions.map(f=>`<button class="list-row" data-detail="${f.id}"><span class="flag ${f.tone}"><span class="mark">${f.mark}</span></span><span class="row-body"><strong>${f.name} · ${f.ko}</strong><span>${f.desc}</span></span><span class="row-end">세력 보기</span></button>`).join('');
 document.querySelectorAll('[data-detail]').forEach(el=>el.addEventListener('click',()=>{let id=el.dataset.detail,f=factions.find(x=>x.id===id)||other[id];previous=other[id]?'islands':'factions';document.getElementById('detail-back').textContent=previous==='islands'?'섬과 길드':'해적 세력';document.getElementById('detail-crumb').textContent=f.ko||f.name;document.getElementById('detail-flag').innerHTML=`<div class="flag ${f.tone}"><span class="mark">${f.mark}</span></div>`;document.getElementById('detail-title').textContent=f.name+(f.ko?' · '+f.ko:'');document.getElementById('detail-text').textContent=f.detail;show('detail',{route:'detail-'+id})}));
 document.getElementById('detail-back').addEventListener('click',()=>show(previous));
 function returnToAtlas(){show('home',{scroll:'atlas'});let stage=document.querySelector('.map-stage');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){stage.classList.remove('zooming');stage.classList.add('zoomout');setTimeout(()=>stage.classList.remove('zoomout'),620)}}
-const factionRecords = {compact:'BLACK FLAG COMPACT',serpents:'CRIMSON SERPENTS',syndicate:'GOLDEN CHAIN',marrow:'IRON MARROW',widows:'SEA WIDOWS',nightfall:'NIGHTFALL',tortuga:'TORTUGA',hunter:'HUNTER',ledger:'THE SALT LEDGER'};
-document.querySelectorAll('[data-detail]').forEach(button => button.addEventListener('click', () => {
-  const key = recordId(factionRecords[button.dataset.detail]);
-  document.querySelector('#detail .record-body')?.remove();
-  if (!key) return;
-  const article = document.createElement('article');
-  article.className = 'record-body';
-  article.innerHTML = records[key].html;
-  document.querySelector('#detail .shell').append(article);
-}));
 document.querySelectorAll('[data-zoom-out]').forEach(el=>el.addEventListener('click',returnToAtlas));
 let selectedCountry='nevado';
 function openCountry(id) {
@@ -109,27 +39,14 @@ function openCountry(id) {
   document.getElementById('country-summary-text').textContent = country.summary || '국가 기록 준비 중입니다.';
   document.getElementById('nation-page-button').textContent = country.ko + ' 상세 보기';
   const map = document.getElementById('country-map');
-  map.hidden = true;
-  let plate = document.getElementById('regional-map');
-  if (!plate) {
-    plate = document.createElement('img');
-    plate.id = 'regional-map';
-    map.after(plate);
-    makeZoomable(plate);
-  }
-  plate.parentElement.hidden = isAlbion;
-  if (!isAlbion) {
-    plate.src = 'assets/map-' + id + '.webp';
-    plate.alt = country.ko + ' 확대 지도';
-    plate.parentElement.setAttribute('aria-label', plate.alt + ' 크게 보기');
-  }
+  map.hidden = isAlbion;
   map.style.setProperty('--country-x', country.x + '%');
   map.style.setProperty('--country-y', country.y + '%');
   map.style.setProperty('--country-size', country.size + '%');
   map.setAttribute('aria-label',country.ko + ' 확대 지도');
   document.getElementById('albion-city-atlas').hidden = !isAlbion;
   document.getElementById('city-directory').hidden = !isAlbion;
-  document.querySelector('.country-frame').classList.add('has-city-map');
+  document.querySelector('.country-frame').classList.toggle('has-city-map', isAlbion);
   document.querySelector('#country .sea-note').hidden = !isAlbion;
   show('country', {route:'country-' + id});
 }
@@ -143,9 +60,6 @@ function openNationPage(id) {
   document.getElementById('nation-sheet-title').textContent = country.name + ' · ' + country.ko;
   document.getElementById('nation-sheet-text').textContent = country.summary || '국가 기록 준비 중입니다.';
   document.getElementById('generic-nation').hidden = id === 'albion';
-  const key = recordId(countryNames[id]);
-  document.querySelector('#generic-nation .nation-sheet').hidden = true;
-  document.getElementById('nation-record').innerHTML = records[key].html;
   document.getElementById('albion-nation').hidden = id !== 'albion';
   const cover = document.getElementById('nation-cover-image');
   cover.src = nationCoverImages[id];
@@ -330,8 +244,7 @@ function restoreRoute() {
   const route = location.hash.slice(1);
   restoringRoute = true;
   try {
-    if (route.startsWith('record-') && records[route.slice(7)]) openRecord(route.slice(7));
-    else if (route === 'atlas') show('home', {scroll:'atlas'});
+    if (route === 'atlas') show('home', {scroll:'atlas'});
     else if (route.startsWith('nation-albion-') && albionTopics[route.slice(14)]) openAlbionTopic(route.slice(14));
     else if (route.startsWith('nation-') && countries[route.slice(7)]) openNationPage(route.slice(7));
     else if (route.startsWith('country-') && countries[route.slice(8)]) openCountry(route.slice(8));

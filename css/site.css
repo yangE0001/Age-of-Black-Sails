@@ -221,12 +221,3 @@
   .map-stage .hotspot {min-width:0;min-height:0;}
   .map-stage .hotspot:focus-visible {font-size:11px;}
 }
-.record-body {max-width:54rem; margin:2rem auto; padding:clamp(1.2rem,4vw,3rem); background:#e9d9b7; color:#30271d; line-height:1.85; overflow-wrap:anywhere}
-.record-body a,.folio > .nation-link {text-decoration:underline; font-weight:700}
-.record-body h2,.record-body h3 {margin-top:1.8em}
-.record-body table {display:block; overflow-x:auto}
-.record-body img {display:block; max-width:100%; height:auto}
-.record-body {min-width:0; overflow-x:clip}
-#regional-map {display:block; width:100%; height:auto}
-.country-frame .zoomable-photo {width:100%}
-.country-frame .zoomable-photo[hidden] {display:none}
