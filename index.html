@@ -10,7 +10,7 @@
 <body>
 <header class="masthead shell">
   <a class="brand" href="#home" data-go="home"><span class="rose">✧</span><span>AGE OF BLACK SAILS</span></a>
-  <nav class="nav" aria-label="주 메뉴"><button data-go="home">WORLD</button><button data-go="home" data-scroll="atlas">ATLAS</button><button data-go="caribbean">CARIBBEAN</button><button data-go="downloads">LOREBOOK</button><button data-go="admin">관리</button></nav>
+  <nav class="nav" aria-label="주 메뉴"><button data-go="home">WORLD</button><button data-go="home" data-scroll="atlas">ATLAS</button><button data-go="caribbean">CARIBBEAN</button><button disabled title="영문 로어북 준비 중">LOREBOOK</button><button data-go="admin">관리</button></nav>
 </header>
 <main>
 <p id="load-error" class="shell" role="alert" hidden>설정 자료를 불러오지 못했습니다. 페이지를 새로고침하거나 웹 서버에서 열어 주세요.</p>
@@ -132,19 +132,9 @@
 </div></div></section>
 <section class="view" id="nation-topic"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button id="topic-back-country">알비온 확대</button> / <button id="topic-back-overview">알비온</button> / <b id="topic-crumb">기록</b></div><div class="topic-page-head"><span class="small-label">THE ALBION ARCHIVE · 알비온 자료</span><h1 class="view-title" id="topic-title"></h1><p class="view-sub" id="topic-subtitle" hidden></p></div><div class="albion-archive"><aside class="albion-index" id="topic-index" aria-label="알비온 세부 자료"></aside><article class="albion-overview-paper texture topic-body"><div id="chapter-jump"></div><div id="topic-article" class="archive-text"></div><div class="albion-readmore"><a href="https://app.notion.com/p/ALBION-EMPIRE-42e6daa83b138177baabc651d2083a20" target="_blank" rel="noopener noreferrer">알비온 노션 원문 보기</a></div><button class="topic-back" id="topic-back-bottom">알비온으로 돌아가기</button></article></div></div></section>
 <section class="view" id="detail"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <button id="detail-back">해적 세력</button> / <b id="detail-crumb">상세</b></div><span class="small-label">From the archives</span><div class="detail texture"><div id="detail-flag"></div><div><h2 id="detail-title"></h2><p id="detail-text"></p></div></div></div></section>
-<section class="view" id="downloads"><div class="shell"><div class="crumb"><button data-go="home">메인</button> / <b>로어북 다운로드</b></div><span class="small-label">The archives · 로어북</span><h1 class="view-title">LOREBOOK <em>DOWNLOAD</em></h1><p class="view-sub">공개 설정을 담은 SillyTavern 월드 인포 파일입니다.</p><div class="list-paper texture"><a class="nation-link" href="data/lorebook.json" download="Age-of-Black-Sails.json">로어북 다운로드 (.json)</a></div></div></section>
+<section class="view" id="downloads"><div class="shell"><div class="crumb"><button data-go="home">메인</button> / <b>로어북 다운로드</b></div><span class="small-label">The archives · 로어북</span><h1 class="view-title">LOREBOOK <em>DOWNLOAD</em></h1><p class="view-sub">영문 로어북을 준비하고 있습니다.</p></div></section>
 <section class="view" id="admin"><div class="shell"><div class="crumb"><button data-go="home">메인</button> / <b>관리자</b></div><span class="small-label">Private desk · 관리자 전용</span><h1 class="view-title">THE <em>ARCHIVE DESK</em></h1>
-<form class="admin-gate" id="desk-login"><h2>관리자 로그인</h2><label>GitHub 액세스 토큰<input id="desk-token" type="password" autocomplete="off" required></label><p>이 저장소 관리자의 세분화된 토큰을 사용하세요. 저장에는 Contents 읽기·쓰기 권한이 필요합니다. 토큰은 현재 탭에서만 사용합니다.</p><button>로그인</button></form>
-<div id="desk" class="admin-gate" hidden>
-<button type="button" id="logout">로그아웃</button><h2>로어북 편집</h2>
-<label>기존 항목<select id="entries"></select></label><button id="new-entry">새 항목</button>
-<label>항목 이름<input id="entry-name"></label><label>설정 원문<textarea id="entry-source" rows="6"></textarea></label>
-<button id="generate">요약·키워드 생성</button>
-<label>호출 키워드 (쉼표로 구분)<input id="entry-keys"></label>
-<label>로어북에 들어갈 본문<textarea id="entry-content" rows="6"></textarea></label>
-<button id="publish-entry">저장 및 배포</button><button id="export-book">현재 배포본 백업 (.json)</button>
-<a class="nation-link" href="https://github.com/yangE0001/Age-of-Black-Sails/commits/main/data/lorebook.json" target="_blank" rel="noopener">변경 이력과 이전 버전</a>
-</div><p id="desk-status" role="status" aria-live="polite"></p></div></section>
+<p class="view-sub">로어북 편집과 생성은 개편 기간 동안 쉬어갑니다.</p></div></section>
 <section class="view" id="record"><div class="shell"><div class="crumb"><a id="record-parent" hidden></a> <a href="#record-38b6daa83b13803f80d9c65428138e43">설정집 목차</a> / <button data-go="home" data-scroll="atlas">세계 지도</button></div><h1 class="view-title"></h1><article class="record-body"></article></div></section>
 </main>
 <dialog class="image-viewer" id="image-viewer" aria-label="삽화 확대 보기">
@@ -153,6 +143,6 @@
 </dialog>
 <footer class="site-foot shell"><span>✧ &nbsp; AGE OF BLACK SAILS</span><span>세계관 설정집</span></footer>
 <script src="js/app.js" type="module"></script>
-<script type="module" src="js/desk.js"></script>
+
 </body>
 </html>
