@@ -68,7 +68,7 @@ function recordLink(key, label) {
   link.textContent = label;
   return link;
 }
-document.querySelector('#overview .folio').append(recordLink(rootRecord, '세계관 설정집 전체 보기'));
+document.querySelector('#overview .folio').after(recordLink(rootRecord, '세계관 설정집 전체 보기'));
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#record-"]');
   if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
