@@ -379,3 +379,13 @@
 @media(min-width:760px){#characters .portrait-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
 
 .portrait-card[href="#rowena"] img,#rowena figure:has([data-portrait="rowena"][aria-pressed="true"]) img{filter:grayscale(1)}
+
+.port-entry,.bookgrid a{display:flex;flex-direction:column;gap:8px;padding:18px;color:#eddbb6;border:1px solid #947950;text-decoration:none;background:#201f19}
+.port-entry{max-width:640px;margin:28px auto;text-align:center}
+.port-entry small,.bookgrid small{color:#cfb584;letter-spacing:.06em}
+.bookgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,246px),1fr));gap:12px}
+.bookgrid a:hover,.port-entry:hover{background:#403626}
+#downloads h2{margin:36px 0 14px}
+#downloads .nation-link{display:inline-block;margin:20px 0}
+#san-rosa footer{flex-wrap:wrap}
+#islands a[href="#san-rosa"]{display:block;color:inherit}

@@ -1,4 +1,4 @@
-import {renderNation} from './nations.js';
+import {renderNation} from './nations.js?v=archive-2';
 const response = await fetch('./data/world.json').catch(() => null);
 if (!response?.ok) {
   document.getElementById('load-error').hidden = false;
@@ -78,7 +78,7 @@ document.addEventListener('click', event => {
 
 const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
-const peoplePages = ['characters', 'killian', 'sunny', 'elwyn', 'rowena'];
+const peoplePages = ['san-rosa', 'characters', 'killian', 'sunny', 'elwyn', 'rowena'];
 pageIds.push('record','sirens',...peoplePages);
 history.scrollRestoration = 'manual';
 function savePosition() {

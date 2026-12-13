@@ -3,7 +3,7 @@ const profiles = {
     facts: ['수도','통치자','통치 가문','화폐'],
     lead: '황금 무역로를 지키는 해양 왕국. 루브리카타의 왕실과 알타르나 성좌가 권위를 나누고, 드워프와 함께 발전시킨 정밀가공 기술이 광산과 공방을 잇는다.',
     cards: [
-      ['역사','MARITIME HISTORY','황금항로를 둘러싼 경쟁','알비온과 150년에 걸쳐 항로와 항구를 다퉜다. 해상패권이 기운 뒤에도 에스파다의 황금선단은 바다를 건넌다.'],
+      ['역사','MARITIME HISTORY','황금항로를 둘러싼 경쟁','알비온과 150년에 걸쳐 항로와 항구를 다퉜다. 해상패권이 기운 뒤에도 황금선단은 수인대륙의 산 로사에서 금과 은, 희귀 광물을 싣고 본국으로 향한다.'],
       ['정치와 통치','CROWN & FAITH','국왕과 알타르나 성좌','국왕은 세속의 일을 다스린다. 성좌는 프리모르디아 신앙을 바탕으로 왕권에 정당성을 부여하고 그 행사에 관여한다.'],
       ['경제와 화폐','MINES & WORKSHOPS','금광에서 공방까지','광산에서 나온 금속, 포도밭의 수확물, 드워프와의 기술 교류가 에스파다의 내륙 경제를 떠받친다.']]
   },
@@ -64,6 +64,7 @@ export function renderNation(host, id, key, records, openRecord, makeZoomable) {
   const form = {espada:'KINGDOM',nevado:'GRAND DUCHY',ashkari:'SULTANATE',valen:'MARITIME STATES',boregne:'ROYAUME'}[id];
   if (form) title.append(Object.assign(document.createElement('em'),{textContent:form}));
   find('.albion-lead').textContent = profile.lead;
+  if (id === 'espada') find('.albion-heading').insertAdjacentHTML('beforeend','<a class="nation-link" href="#san-rosa">산 로사 항구 보기 ›</a>');
   const quotation = source.querySelector('blockquote');
   if (quotation?.textContent.trim()) {
     const motto = document.createElement('div');
