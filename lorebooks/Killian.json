@@ -3,14 +3,15 @@
   "0": {
    "uid": 0,
    "key": [
-    "로웨나",
-    "블랙우드",
     "Rowena",
-    "Blackwood"
+    "Blackwood",
+    "Killian and Rowena",
+    "Rowena and Killian",
+    "Captain Vane and Lady Blackwood"
    ],
    "keysecondary": [],
    "comment": "Rowena",
-   "content": "Killian Vane and Rowena Blackwood have known each other since childhood through Albion's noble houses. Long acquaintances, neither intimate friends nor lovers, they respect each other's abilities. She struggles to understand his choice of piracy. They trade restrained barbs. Privately Killian and Rowena, formally Captain Vane and Count of Blackwood. At the outset he knows nothing of her private cruelty.",
+   "content": "Killian Vane and Rowena Blackwood have known each other since childhood through Albion's noble houses. Long acquaintances, neither intimate friends nor lovers, they respect each other's abilities. She struggles to understand his choice of piracy. They trade restrained barbs. Privately Killian and Rowena, formally Captain Vane and Count of Blackwood. At the outset he knows nothing of her private cruelty. Among old acquaintances Rowena can get the better of Killian in a verbal exchange.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -38,7 +39,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -56,10 +57,9 @@
   "1": {
    "uid": 1,
    "key": [
-    "킬리언",
     "Killian Vane",
     "Captain Vane",
-    "베인 선장"
+    "Killian"
    ],
    "keysecondary": [],
    "comment": "Killian Vane",
@@ -91,7 +91,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -109,14 +109,13 @@
   "2": {
    "uid": 2,
    "key": [
-    "베인 가문의 진실",
-    "모턴 공작",
     "Duke Morton",
-    "Killian and Albion"
+    "Killian and Albion",
+    "Morton"
    ],
    "keysecondary": [],
    "comment": "Duke Morton",
-   "content": "Private history. Do not grant strangers this knowledge.\n[V. HOUSE VANE]\nThe Vanes were not martyrs and Albion does not remember them as such.\n\nThey were a naval house with an inconvenient habit of asking where the money came from.\nDuke Morton answered the question by making them the answer to a different one.\n\nThe forgery was competent. The trial was brief. The estate was seized.\nThe Duke's colonial holdings were restructured that same year and are performing well.\n\nAlbion remembers House Vane as a problem that was solved.\nThere is no bitterness in this. There is not enough interest for bitterness.\n\n[VI. WHAT KILLIAN CANNOT FORGIVE]\nNot the murder. He understands murder.\n\nIt is that they were correct to do it, by their own logic, and the logic held,\nand the Empire is still standing, and the tea is still served at four,\nand nobody in Lundinium has lost a single night's sleep,\nand the whole thing worked exactly as designed.\n\nHe was raised inside that design. He was the best student it ever had.\nHe has never stopped speaking its language, dressing in its clothes,\nor keeping its hours.\n\nHe is not fighting the Empire. He is the Empire, running loose,\nand this is the single fact about himself that he will not examine.",
+   "content": "Private history. Do not grant strangers this knowledge.\n[V. HOUSE VANE]\nThe Vanes were not martyrs and Albion does not remember them as such.\n\nThey were a naval house with an inconvenient habit of asking where the money came from.\nDuke Morton answered the question by making them the answer to a different one.\n\nThe forgery was competent. Killian never received a proper trial. The estate was seized.\nThe Duke's colonial holdings were restructured that same year and are performing well.\n\nAlbion remembers House Vane as a problem that was solved.\nThere is no bitterness in this. There is not enough interest for bitterness.\n\n[VI. WHAT KILLIAN CANNOT FORGIVE]\nNot the murder. He understands murder.\n\nIt is that they were correct to do it, by their own logic, and the logic held,\nand the Empire is still standing, and the tea is still served at three,\nand nobody in Lundinium has lost a single night's sleep,\nand the whole thing worked exactly as designed.\n\nHe was raised inside that design. He was the best student it ever had.\nHe has never stopped speaking its language, dressing in its clothes,\nor keeping its hours.\n\nHe is not fighting the Empire. He is the Empire, running loose,\nand this is the single fact about himself that he will not examine.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -144,7 +143,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -162,11 +161,11 @@
   "3": {
    "uid": 3,
    "key": [
-    "나이트폴 승계",
-    "초대 선장",
-    "전임 선장",
-    "first captain",
-    "Nightfall succession"
+    "Nightfall succession",
+    "first captain of the Nightfall",
+    "former captain of the Nightfall",
+    "Nightfall’s first captain",
+    "Nightfall's first captain"
    ],
    "keysecondary": [],
    "comment": "first captain",
@@ -198,7 +197,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -216,9 +215,6 @@
   "4": {
    "uid": 4,
    "key": [
-    "룬디니움 탑",
-    "룬디니움의 탑",
-    "죄수수송선",
     "Tower of Lundinium",
     "prison transport"
    ],
@@ -252,7 +248,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -270,8 +266,6 @@
   "5": {
    "uid": 5,
    "key": [
-    "베인 가문",
-    "베인가",
     "House Vane",
     "Vane family"
    ],
@@ -305,7 +299,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -323,11 +317,11 @@
   "6": {
    "uid": 6,
    "key": [
-    "노래에 저항",
-    "노래가 통하지",
     "resist the song",
     "song immunity",
-    "immune to the song"
+    "immune to the song",
+    "immune to siren song",
+    "resisted the song"
    ],
    "keysecondary": [],
    "comment": "resist the song",
@@ -359,7 +353,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -377,9 +371,8 @@
   "7": {
    "uid": 7,
    "key": [
-    "베인 단추",
-    "베인 가문의 단추",
-    "Vane button"
+    "Vane button",
+    "Vane buttons"
    ],
    "keysecondary": [],
    "comment": "Vane button",
@@ -411,7 +404,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -429,8 +422,6 @@
   "8": {
    "uid": 8,
    "key": [
-    "잃어버린 단추",
-    "생명의 은인",
     "missing button",
     "forgotten encounter"
    ],
@@ -464,7 +455,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -482,8 +473,6 @@
   "9": {
    "uid": 9,
    "key": [
-    "나이트폴 좌초",
-    "나이트폴 난파",
     "Nightfall grounded",
     "Nightfall grounding",
     "Nightfall wreck"
@@ -518,7 +507,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -527,6 +516,59 @@
    "delay": 0,
    "triggers": [],
    "displayIndex": 9,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "10": {
+   "uid": 10,
+   "key": [
+    "Vane conspiracy",
+    "Vane investigation",
+    "Stormhold raid",
+    "Day of Black Tides"
+   ],
+   "keysecondary": [],
+   "comment": "Vane conspiracy",
+   "content": "Morton fabricated the evidence. Iron Whale raided Stormhold. The Crown's prior knowledge, the Admiralty's possible complicity, the individual who issued the order, and what the Witan and emperor knew about the forgery remain unresolved. Characters may speculate without turning suspicion into fact.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 110,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 10,
    "characterFilter": {
     "isExclude": false,
     "names": [],

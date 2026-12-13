@@ -3,9 +3,6 @@
   "0": {
    "uid": 0,
    "key": [
-    "알려진 세계",
-    "세계관",
-    "일곱 나라",
     "known world",
     "seven nations",
     "world powers"
@@ -40,7 +37,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -58,9 +55,6 @@
   "1": {
    "uid": 1,
    "key": [
-    "대항해",
-    "패권 전환",
-    "해상 패권",
     "Age of Exploration",
     "naval supremacy"
    ],
@@ -94,7 +88,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -112,9 +106,6 @@
   "2": {
    "uid": 2,
    "key": [
-    "수인국",
-    "수인대륙",
-    "수인 대륙",
     "Beastfolk Realm",
     "Beastmen",
     "Beastfolk continent"
@@ -149,7 +140,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -167,7 +158,6 @@
   "3": {
    "uid": 3,
    "key": [
-    "검은 돛의 시대",
     "Age of Black Sails",
     "Black Sails Era"
    ],
@@ -201,7 +191,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -219,8 +209,6 @@
   "4": {
    "uid": 4,
    "key": [
-    "수인 거래",
-    "비인간 종족",
     "beastfolk trade",
     "nonhuman peoples"
    ],
@@ -254,7 +242,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -263,6 +251,58 @@
    "delay": 0,
    "triggers": [],
    "displayIndex": 4,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "5": {
+   "uid": 5,
+   "key": [
+    "Artes",
+    "arcane materials",
+    "supernatural crafts"
+   ],
+   "keysecondary": [],
+   "comment": "Artes",
+   "content": "Artes is the collective name for practical traditions and disciplines that use traces of the supernatural. Processed materials extend the life of sails and hulls or improve medicines and tools. Ships still need wind and crews, patients still require diagnosis and care, and rare ingredients and skilled labor make precision work expensive.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 105,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 5,
    "characterFilter": {
     "isExclude": false,
     "names": [],

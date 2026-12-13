@@ -3,10 +3,10 @@
   "0": {
    "uid": 0,
    "key": [
-    "인어의 값",
-    "인어 시세",
     "siren price",
-    "siren value"
+    "siren value",
+    "living siren price",
+    "siren market"
    ],
    "keysecondary": [],
    "comment": "siren price",
@@ -38,7 +38,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -56,12 +56,13 @@
   "1": {
    "uid": 1,
    "key": [
-    "더블룬",
-    "레알",
-    "카리브해 물가",
     "doubloon",
     "Caribbean prices",
-    "Caribbean wages"
+    "Caribbean wages",
+    "doubloons",
+    "silver real",
+    "copper bits",
+    "reals"
    ],
    "keysecondary": [],
    "comment": "doubloon",
@@ -93,7 +94,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -111,9 +112,6 @@
   "2": {
    "uid": 2,
    "key": [
-    "포트로얄",
-    "포트 로얄",
-    "포트 로열",
     "Port Royal"
    ],
    "keysecondary": [],
@@ -146,7 +144,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -164,8 +162,6 @@
   "3": {
    "uid": 3,
    "key": [
-    "카리브해",
-    "카리브 해",
     "Caribbean"
    ],
    "keysecondary": [],
@@ -198,7 +194,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -216,12 +212,11 @@
   "4": {
    "uid": 4,
    "key": [
-    "토르투가",
     "Tortuga"
    ],
    "keysecondary": [],
    "comment": "Tortuga",
-   "content": "Keywords: Tortuga, pirate city, lawless port, black market, illegal auction, siren auction\n\n### Tortuga\n**Type:** Pirate City / Black Market Hub  \n**Status:** Lawless, yet tolerated\n\n#### Overview\nTortuga is the most infamous pirate city in the Caribbean.  \nIt is not a city without law, but a city where law has been replaced by money, contracts, and silence.\n\nEmpires know of its existence.  \nThey simply choose not to erase it.\n\n---\n\n#### Political Status\n- Not claimed by any nation\n- Quietly tolerated by imperial powers\n- Serves as a pressure valve for illegal trade and noble corruption\n\nDestroying Tortuga would not end crime.  \nIt would only spread it elsewhere.\n\n---\n\n#### City Structure\nTortuga is divided by wealth and secrecy rather than walls.\n\n- **Lower Docks:**  \n  Pirate crews, smugglers, siren hunters, and slavers  \n  Open trade of weapons, chains, cages, and harpoons\n\n- **Market Ward:**  \n  Black markets and broker halls  \n  Contracts, forged documents, living cargo, and contraband\n\n- **Velvet Tier:**  \n  Hidden upper district  \n  Private salons and sealed auction chambers  \n  Accessible only by invitation and payment\n\n---",
+   "content": "Keywords: Tortuga, pirate city, lawless port, black market, illegal auction, siren auction\n\n### Tortuga\n**Type:** Pirate City / Black Market Hub  \n**Status:** Lawless, yet tolerated\n\n#### Overview\nTortuga is the most infamous pirate city in the Caribbean.  \nIt is not a city without law, but a city where law has been replaced by money, contracts, and silence.\n\nEmpires know of its existence.  \nThey simply choose not to erase it.\n\n---\n\n#### Political Status\n- Not claimed by any nation\n- Quietly tolerated by imperial powers\n- Serves as a pressure valve for illegal trade and noble corruption\n\nDestroying Tortuga would not end crime.  \nIt would only spread it elsewhere.\n\n---\n\n#### City Structure\nTortuga is divided by wealth and secrecy rather than walls.\n\n- **Lower Docks:**  \n  Pirate crews, smugglers, siren hunters, and slavers  \n  Open trade of weapons, chains, cages, and harpoons\n\n- **Market Ward:**  \n  Black markets and broker halls  \n  Contracts, forged documents, living cargo, and contraband\n\n- **Velvet Tier:**  \n  Private wooded satellite island off Tortuga  \n  Private salons and sealed auction chambers  \n  Accessible only by invitation and payment\n\n---",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -249,7 +244,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -267,14 +262,12 @@
   "5": {
    "uid": 5,
    "key": [
-    "블랙하버",
-    "블랙 하버",
     "Blackharbor",
     "Black Harbor"
    ],
    "keysecondary": [],
    "comment": "Blackharbor",
-   "content": "### Blackharbor\n**Type:** Military Port City\n\n#### Overview\nThe primary Royal Navy headquarters in the Caribbean.\n\n#### Significance\n- Naval academies and shipyards\n- Heavy military presence\n- Site of Killian Vane’s imprisonment and escape\n\nIt is the city he despises most.",
+   "content": "Blackharbor is the Royal Navy's Caribbean base. It has docks, shipyards, repair facilities and overseas training for serving personnel. The officer academy is in Erdia. The Imperial Spine links Blackharbor to the homeland and Port Royal. The port also receives penal postings. The precise penal terms remain unspecified.\nKillian Vane spent about three months in the lower cells of the Tower of Lundinium. Blackharbor was his intended destination. He escaped the transport before arrival and saw his family retainer die during the escape. He was never imprisoned at Blackharbor.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -302,7 +295,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -320,8 +313,6 @@
   "6": {
    "uid": 6,
    "key": [
-    "산로사",
-    "산 로사",
     "San Rosa"
    ],
    "keysecondary": [],
@@ -354,7 +345,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -372,9 +363,8 @@
   "7": {
    "uid": 7,
    "key": [
-    "상부 산호초",
-    "상부산호초",
-    "Upper Reefs"
+    "Upper Reefs",
+    "Upper Reef"
    ],
    "keysecondary": [],
    "comment": "Upper Reefs",
@@ -406,7 +396,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -424,8 +414,6 @@
   "8": {
    "uid": 8,
    "key": [
-    "블러디 케이",
-    "블러디케이",
     "Bloody Cay"
    ],
    "keysecondary": [],
@@ -458,7 +446,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -476,8 +464,6 @@
   "9": {
    "uid": 9,
    "key": [
-    "주요 항로",
-    "무역 항로",
     "trade routes",
     "major sea routes"
    ],
@@ -511,7 +497,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -529,9 +515,6 @@
   "10": {
    "uid": 10,
    "key": [
-    "황금항로",
-    "황금 항로",
-    "황금 무역로",
     "Golden Route"
    ],
    "keysecondary": [],
@@ -564,7 +547,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -582,8 +565,6 @@
   "11": {
    "uid": 11,
    "key": [
-    "제국의 척추",
-    "제국 간선",
     "Imperial Spine"
    ],
    "keysecondary": [],
@@ -616,7 +597,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -634,8 +615,6 @@
   "12": {
    "uid": 12,
    "key": [
-    "상인의 혈맥",
-    "상인 무역로",
     "Merchant Veins"
    ],
    "keysecondary": [],
@@ -668,7 +647,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -686,8 +665,6 @@
   "13": {
    "uid": 13,
    "key": [
-    "상부 산호초 항로",
-    "상부 산호초 지름길",
     "Upper Reefs Passage"
    ],
    "keysecondary": [],
@@ -720,7 +697,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -738,8 +715,6 @@
   "14": {
    "uid": 14,
    "key": [
-    "밀수꾼의 장막",
-    "밀수 항로",
     "Smuggler’s Veil",
     "Smuggler's Veil"
    ],
@@ -773,7 +748,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -791,8 +766,6 @@
   "15": {
    "uid": 15,
    "key": [
-    "죽음의 항로",
-    "선박의 묘지",
     "Dead Passage",
     "Graveyard of Ships"
    ],
@@ -826,7 +799,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -844,10 +817,9 @@
   "16": {
    "uid": 16,
    "key": [
-    "상부 산호초 협곡",
-    "상부 산호초 지름길",
     "Upper Reefs canyon",
-    "short way to Tortuga"
+    "short way to Tortuga",
+    "reef canyon"
    ],
    "keysecondary": [],
    "comment": "Upper Reefs canyon",
@@ -879,7 +851,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -897,8 +869,6 @@
   "17": {
    "uid": 17,
    "key": [
-    "토르투가 신분",
-    "토르투가 질서",
     "Tortuga customs",
     "Tortuga government"
    ],
@@ -932,7 +902,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -950,9 +920,6 @@
   "18": {
    "uid": 18,
    "key": [
-    "선원 임금",
-    "전리품 분배",
-    "전리품 몫",
     "crew wages",
     "prize shares",
     "repair costs"
@@ -987,7 +954,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1005,9 +972,6 @@
   "19": {
    "uid": 19,
    "key": [
-    "불법경매",
-    "불법 경매",
-    "인어 경매",
     "Velvet Tier",
     "siren auction",
     "illegal auction"
@@ -1042,7 +1006,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1060,8 +1024,6 @@
   "20": {
    "uid": 20,
    "key": [
-    "토르투가 세력",
-    "토르투가의 킬리언",
     "Tortuga factions",
     "Killian in Tortuga"
    ],
@@ -1095,7 +1057,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1113,8 +1075,6 @@
   "21": {
    "uid": 21,
    "key": [
-    "토르투가 규칙",
-    "경매장 규칙",
     "Tortuga rules",
     "auction etiquette"
    ],
@@ -1148,7 +1108,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1166,8 +1126,6 @@
   "22": {
    "uid": 22,
    "key": [
-    "상부 산호초 내해",
-    "산호초 안쪽",
     "Upper Reefs lagoon",
     "inner waters"
    ],
@@ -1201,7 +1159,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1219,8 +1177,6 @@
   "23": {
    "uid": 23,
    "key": [
-    "산호초의 노래",
-    "산호초 노랫소리",
     "Reef song",
     "singing in the reefs"
    ],
@@ -1254,7 +1210,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1272,8 +1228,6 @@
   "24": {
    "uid": 24,
    "key": [
-    "써니의 유배지",
-    "산호초 유배",
     "Sunny’s exile",
     "Sunny's exile"
    ],
@@ -1307,7 +1261,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -1316,6 +1270,315 @@
    "delay": 0,
    "triggers": [],
    "displayIndex": 24,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "25": {
+   "uid": 25,
+   "key": [
+    "Turtle Market",
+    "Tortuga market"
+   ],
+   "keysecondary": [],
+   "comment": "Turtle Market",
+   "content": "On the main island, covered passages, small squares and crooked lanes connect old shops and stalls. Fish, spices, fruit, clothes, crockery, secondhand goods and stolen cargo are sold side by side. An object's origin does not determine which aisle it belongs in.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 125,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 25,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "26": {
+   "uid": 26,
+   "key": [
+    "Drinking Ogre",
+    "Ogre tavern"
+   ],
+   "keysecondary": [],
+   "comment": "Drinking Ogre",
+   "content": "An old harborside inn recognizable by a faded ogre raising a mug. Sailors, pirates, traders and travelers share meals below. Upstairs the doors and windows close, beds come with blankets, and a private bath costs extra. Clean bedding and privacy from noise are another matter.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 126,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 26,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "27": {
+   "uid": 27,
+   "key": [
+    "Rotten Wild Rose",
+    "rose sign"
+   ],
+   "keysecondary": [],
+   "comment": "Rotten Wild Rose",
+   "content": "A single black rose and orange-red lamps mark this long-standing tavern, inn and brothel a few alleys from Tortuga's port. Food and drink downstairs, rooms upstairs. Ordinary travelers can stay. Roses are customary signs in the trade, with no official code for number or color.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 127,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 27,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "28": {
+   "uid": 28,
+   "key": [
+    "Velvet Tier island",
+    "Velvet landing",
+    "Velvet Tier entrance"
+   ],
+   "keysecondary": [],
+   "comment": "Velvet Tier island",
+   "content": "Tortuga’s private auction enclave occupies an entire smaller island just offshore. From its private landing a wooded path leads to the main building. Only rooftops and parts of the towers show through the trees from the shore. Golden Chain handles private bids, intermediaries, lodging, transport and confidentiality.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 128,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 28,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "29": {
+   "uid": 29,
+   "key": [
+    "Tortuga waterfront",
+    "Tortuga harbor",
+    "Tortuga harbour"
+   ],
+   "keysecondary": [],
+   "comment": "Tortuga waterfront",
+   "content": "Piers, warehouses, shipyards and inns follow a broad warm bay. Buildings climb the hill in irregular clusters. No royal palace or single citadel commands the city. Ships come for provisions, repairs and trade, licit and illicit alike.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 129,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 29,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "30": {
+   "uid": 30,
+   "key": [
+    "Port Royal estate",
+    "Port Royal villa",
+    "Port Royal black market"
+   ],
+   "keysecondary": [],
+   "comment": "Port Royal estate",
+   "content": "The imperial estate office, customs, merchant houses and warehouses share the island with a royal villa. The nearby free port of Tortuga has no official friendly status, although business crosses freely between them. Periodic seizures have not mapped the full extent of the black market.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 130,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 30,
    "characterFilter": {
     "isExclude": false,
     "names": [],

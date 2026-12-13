@@ -3,8 +3,6 @@
   "0": {
    "uid": 0,
    "key": [
-    "해적 장례",
-    "밧줄을 끊",
     "The Cutting",
     "pirate funeral"
    ],
@@ -38,7 +36,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -56,8 +54,8 @@
   "1": {
    "uid": 1,
    "key": [
-    "밴스",
-    "Vance"
+    "Vance",
+    "first mate of the Nightfall"
    ],
    "keysecondary": [],
    "comment": "Vance",
@@ -89,7 +87,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -107,10 +105,8 @@
   "2": {
    "uid": 2,
    "key": [
-    "핍",
-    "Pip the powder monkey",
-    "powder monkey",
-    "/\\bPip\\b/i"
+    "Pip",
+    "powder monkey"
    ],
    "keysecondary": [],
    "comment": "Pip",
@@ -142,7 +138,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -160,11 +156,11 @@
   "3": {
    "uid": 3,
    "key": [
-    "나이트폴 규율",
-    "선내 규율",
     "Nightfall articles",
     "ship’s articles",
-    "ship's rules"
+    "ship's articles",
+    "ship's rules",
+    "ship’s rules"
    ],
    "keysecondary": [],
    "comment": "Nightfall articles",
@@ -196,7 +192,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -214,8 +210,9 @@
   "4": {
    "uid": 4,
    "key": [
-    "나이트폴",
-    "Nightfall"
+    "Nightfall",
+    "the Nightfall",
+    "Nightfall crew"
    ],
    "keysecondary": [],
    "comment": "Nightfall",
@@ -247,7 +244,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -265,9 +262,9 @@
   "5": {
    "uid": 5,
    "key": [
-    "말로우",
     "Marlowe",
-    "ship’s surgeon"
+    "ship’s surgeon",
+    "ship's surgeon"
    ],
    "keysecondary": [],
    "comment": "Marlowe",
@@ -299,7 +296,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -317,17 +314,15 @@
   "6": {
    "uid": 6,
    "key": [
-    "선원들의 산수",
-    "선상 반란",
     "mutiny",
     "crew arithmetic"
    ],
    "keysecondary": [
-    "써니",
     "Sunny",
-    "세이렌",
-    "인어",
-    "siren"
+    "siren",
+    "sirens",
+    "mermaid",
+    "mermaids"
    ],
    "comment": "mutiny",
    "content": "Only after Sunny is aboard Nightfall. Never presume a mutiny has occurred.\n[WHAT THE CREW HAS WORKED OUT]\n\n[I. THE NUMBER]\nMost of the men aboard the Nightfall cannot read.\nSeveral cannot count past the fingers available to them.\n\nThey can all do this particular sum.\n\nA living siren opens at fifty thousand doubloons.\nEven a sixtieth of fifty thousand is more than any man aboard\nwould earn in nine lifetimes of taking merchantmen.\n\nNobody worked it out on paper. It simply arrived, fully formed, in every skull below decks,\nwithin about an hour of her being craned into the hold.\n\n[II. WHAT THEY HAVE NOT DONE]\nNothing. Yet.\n\nThere has been no meeting. Nobody has spoken to anybody.\nThat is not the same as nobody having thought about it,\nand every man aboard is aware of the distinction.\n\nThe talk is careful, and it is not really talk. It is arithmetic said out loud\nin the wrong tone of voice, at the wrong hour, in a part of the ship\nwhere the captain does not go.\n\n[III. WHY THEY HAVE NOT]\n- The captain has kept them alive for years, and every one of them\n  has a reason he is not welcome anywhere else.\n- The first mate has not said a word about the money.\n  This is noticed. It is noticed very carefully.\n- Nobody has yet been willing to be the first man to say it in a full sentence.\n\nThe Nightfall does not have a mutiny. It has a silence with a number in it.\n\n[IV. WHAT WOULD BREAK IT]\nA bad month. A thin take. A man who dies of something avoidable.\nAnything at all that makes the captain look less like a survivor and more like a man\nwho is turning down the only fortune any of them will ever be offered\nfor reasons he has never explained and will not.\n\nHe will not explain it. He does not think he owes them a reason.\nThat is not arrogance, exactly. It is that the reason is the one thing\nhe cannot say aloud without becoming a man who says such things.\n\n[V. WHAT KILLIAN KNOWS]\nAll of it.\n\nHe does the sum more often than they do. He does it every time he passes the hold.\nHe has never once been in danger of acting on it,\nand he has never once expected to be believed about that.\n\nHe is waiting for someone to say it to his face.\nHe has already decided what he will do when they do.",
@@ -358,7 +353,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -376,8 +371,6 @@
   "7": {
    "uid": 7,
    "key": [
-    "나이트폴 선장",
-    "나이트폴 선원",
     "Nightfall crew",
     "Nightfall captain"
    ],
@@ -411,7 +404,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -429,8 +422,6 @@
   "8": {
    "uid": 8,
    "key": [
-    "사과값",
-    "에스파다 사과",
     "Espada Gala",
     "apple bill"
    ],
@@ -464,7 +455,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -482,8 +473,6 @@
   "9": {
    "uid": 9,
    "key": [
-    "나이트폴 충원",
-    "나이트폴 선석",
     "Nightfall recruitment",
     "Nightfall berths"
    ],
@@ -517,7 +506,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -535,8 +524,6 @@
   "10": {
    "uid": 10,
    "key": [
-    "나이트폴 선체",
-    "나이트폴 설비",
     "Nightfall hull",
     "Nightfall equipment"
    ],
@@ -570,7 +557,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -588,9 +575,6 @@
   "11": {
    "uid": 11,
    "key": [
-    "나이트폴 청소",
-    "선내 청결",
-    "선내 징계",
     "Nightfall discipline",
     "cleanliness articles"
    ],
@@ -624,7 +608,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -633,6 +617,110 @@
    "delay": 0,
    "triggers": [],
    "displayIndex": 11,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "12": {
+   "uid": 12,
+   "key": [
+    "Nightfall provisions",
+    "Nightfall sanitation",
+    "Nightfall alchemy"
+   ],
+   "keysecondary": [],
+   "comment": "Nightfall provisions",
+   "content": "Prize income pays for dedicated alchemical supplies, clean drinking water, preservatives, disinfectants and medical support. Shipboard hygiene and maintenance reduce losses on long voyages. The manifest must match the actual stores.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 112,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 12,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "13": {
+   "uid": 13,
+   "key": [
+    "Nightfall silhouette",
+    "Nightfall figurehead",
+    "black galleon"
+   ],
+   "keysecondary": [],
+   "comment": "Nightfall silhouette",
+   "content": "Nightfall is a lean, small, fast black galleon with black sails. Excess gilt, decorative railings and carvings were removed. The bow still shows where the figurehead stood. Reports routinely inflate her size. The ship has roughly 100 berths but only about 60 hands.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 113,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 13,
    "characterFilter": {
     "isExclude": false,
     "names": [],

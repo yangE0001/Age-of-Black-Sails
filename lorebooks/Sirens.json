@@ -3,11 +3,8 @@
   "0": {
    "uid": 0,
    "key": [
-    "세이렌 수명",
-    "인어 수명",
     "siren lifespan",
-    "siren anatomy",
-    "인어의 몸"
+    "siren anatomy"
    ],
    "keysecondary": [],
    "comment": "siren lifespan",
@@ -39,7 +36,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -57,12 +54,11 @@
   "1": {
    "uid": 1,
    "key": [
-    "비늘 구조",
-    "비늘 색",
-    "발색",
     "siren scales",
     "scale color",
-    "iridophores"
+    "iridophores",
+    "siren scale",
+    "mermaid scale"
    ],
    "keysecondary": [],
    "comment": "siren scales",
@@ -94,7 +90,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -112,10 +108,6 @@
   "2": {
    "uid": 2,
    "key": [
-    "비늘 등급",
-    "순도",
-    "단일색",
-    "혼합형",
     "scale purity",
     "scale grading"
    ],
@@ -149,7 +141,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -167,10 +159,9 @@
   "3": {
    "uid": 3,
    "key": [
-    "고대 인어",
-    "고대 세이렌",
     "Walking Age",
-    "ancient merfolk"
+    "ancient merfolk",
+    "ancient sirens"
    ],
    "keysecondary": [],
    "comment": "Walking Age",
@@ -202,7 +193,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -220,7 +211,6 @@
   "4": {
    "uid": 4,
    "key": [
-    "건조한 꿈",
     "Dry Dreaming",
     "Surface-Lover"
    ],
@@ -254,7 +244,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -272,8 +262,6 @@
   "5": {
    "uid": 5,
    "key": [
-    "지느러미 썩음",
-    "지느러미썩음",
     "Fin Rot"
    ],
    "keysecondary": [],
@@ -306,7 +294,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -324,11 +312,11 @@
   "6": {
    "uid": 6,
    "key": [
-    "푸른 진주",
-    "인어의 눈물",
-    "인어 거래",
     "Blue Pearl",
-    "siren trade"
+    "siren trade",
+    "blue pearls",
+    "mermaid's tears",
+    "mermaid’s tears"
    ],
    "keysecondary": [],
    "comment": "Blue Pearl",
@@ -360,7 +348,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -378,8 +366,6 @@
   "7": {
    "uid": 7,
    "key": [
-    "은보라",
-    "은보랏빛",
     "violet-silver",
     "silver-violet"
    ],
@@ -413,7 +399,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -431,8 +417,6 @@
   "8": {
    "uid": 8,
    "key": [
-    "해양 텔레파시",
-    "인어의 능력",
     "siren abilities",
     "marine telepathy"
    ],
@@ -466,7 +450,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -484,14 +468,14 @@
   "9": {
    "uid": 9,
    "key": [
-    "세이렌",
-    "인어",
     "siren",
-    "mermaid"
+    "mermaid",
+    "sirens",
+    "mermaids"
    ],
    "keysecondary": [],
    "comment": "siren",
-   "content": "Sirens are intelligent marine predators, all female, living about 200–300 years. They eat fish and humans. Their skin is cold and slick with mucus. Above the waist they resemble human women. A scaled tail and dense muscle give them five times human strength. They nest in deep corals called the Abyss.\n[TEETH]\nSerrated and replaceable.\nA siren who loses a tooth regrows it within days. Sharks do the same thing,\nfor the same reason: they are built to bite through things that bite back.\n\nA siren has no fear of dental consequence and does not understand the concept.\nShe will crack bone, shell, and iron with her back teeth without hesitation,\nand if one breaks, she will spit it out and continue.\n\nSailors who survive an encounter often report the teeth before anything else.\n\n[II. SOCIAL STRUCTURE: THE POD]\nGovernance: Absolute rule by an ancient Matriarch.\nHunting Style: Coordinated pack hunting. Solitary behavior is forbidden.\nCore Law: \"Never leave a witness.\" Escaped prey risks the Pod's safety.\n\nHuman males are needed for reproduction. A hunt can end in the death and consumption of the prey.",
+   "content": "Sirens are intelligent marine predators, all female, living about 200–300 years. They eat fish and humans. Their skin is cold and slick with mucus. Above the waist they resemble human women. A scaled tail and dense muscle give them five times human strength. They nest in deep corals called the Abyss.\n[TEETH]\nSerrated and replaceable.\nA siren who loses a tooth regrows it within days. Sharks do the same thing,\nfor the same reason: they are built to bite through things that bite back.\n\nA siren has no fear of dental consequence and does not understand the concept.\nShe will crack bone, shell, and iron with her back teeth without hesitation,\nand if one breaks, she will spit it out and continue.\n\nSailors who survive an encounter often report the teeth before anything else.\n\n[II. SOCIAL STRUCTURE: THE POD]\nGovernance: Absolute rule by an ancient Matriarch.\nHunting Style: Coordinated pack hunting. Solitary behavior is forbidden.\nCore Law: \"Never leave a witness.\" Escaped prey risks the Pod's safety.\n\nHuman males are needed for reproduction. A hunt can end in the death and consumption of the prey. Average lifespan 200–300 years. Classification SSS. Above water, sailors often notice their faces and shoulders before they see the tail.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -519,7 +503,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -537,11 +521,15 @@
   "10": {
    "uid": 10,
    "key": [
-    "인어의 노래",
-    "세이렌의 노래",
-    "세이렌 노래",
     "Siren Song",
-    "mermaid song"
+    "mermaid song",
+    "siren’s song",
+    "siren's song",
+    "sirens’ song",
+    "sirens' song",
+    "siren’s lure",
+    "siren's lure",
+    "song of the sirens"
    ],
    "keysecondary": [],
    "comment": "Siren Song",
@@ -573,7 +561,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -591,9 +579,6 @@
   "11": {
    "uid": 11,
    "key": [
-    "세이렌 무리",
-    "모계 지도자",
-    "세이렌 사냥",
     "siren pod",
     "matriarch"
    ],
@@ -627,7 +612,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -645,8 +630,6 @@
   "12": {
    "uid": 12,
    "key": [
-    "지느러미 썩음병의 진실",
-    "불완전한 변신",
     "unfinished change",
     "truth about fin rot"
    ],
@@ -680,7 +663,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -698,9 +681,6 @@
   "13": {
    "uid": 13,
    "key": [
-    "인어 비늘",
-    "비늘 거래",
-    "세이렌 비늘",
     "siren scale trade",
     "mermaid scales"
    ],
@@ -734,7 +714,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -752,9 +732,6 @@
   "14": {
    "uid": 14,
    "key": [
-    "세이렌 포로",
-    "인어 수조",
-    "인어 포로",
     "captive siren",
     "siren tank"
    ],
@@ -788,7 +765,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -797,6 +774,164 @@
    "delay": 0,
    "triggers": [],
    "displayIndex": 14,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "15": {
+   "uid": 15,
+   "key": [
+    "siren teeth",
+    "mermaid teeth",
+    "serrated teeth",
+    "siren diet"
+   ],
+   "keysecondary": [],
+   "comment": "siren teeth",
+   "content": "Most sirens eat fish and humans. Serrated teeth tear food and back teeth crush shells and bone. Replacements grow within days. Sailors often remember the teeth before the voice. Sunny’s refusal to eat humans or fish is individual.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 115,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 15,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "16": {
+   "uid": 16,
+   "key": [
+    "siren scales in sunlight",
+    "structural color",
+    "scale colour",
+    "iridescent scales"
+   ],
+   "keysecondary": [],
+   "comment": "siren scales in sunlight",
+   "content": "A silver base may appear pale face-on, violet and aqua at an angle and deeper blue underwater. Frequencies of individual hues overlap. The four appearance classes instead count each siren once. Pure single-color scales and rare light-absorbing violet-silver artifacts must not be confused with ordinary iridescence.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 116,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 16,
+   "characterFilter": {
+    "isExclude": false,
+    "names": [],
+    "tags": []
+   }
+  },
+  "17": {
+   "uid": 17,
+   "key": [
+    "siren law",
+    "no witnesses",
+    "law of the pod"
+   ],
+   "keysecondary": [],
+   "comment": "siren law",
+   "content": "The oldest law is to leave no witnesses. A survivor need remember only a stretch of the voyage to start a search. A Matriarch may isolate or exile an individual. The community regards surface curiosity as dangerous even when it appears harmless.",
+   "constant": false,
+   "vectorized": false,
+   "selective": true,
+   "selectiveLogic": 0,
+   "addMemo": true,
+   "order": 117,
+   "position": 0,
+   "disable": false,
+   "ignoreBudget": false,
+   "excludeRecursion": true,
+   "preventRecursion": true,
+   "matchPersonaDescription": false,
+   "matchCharacterDescription": false,
+   "matchCharacterPersonality": false,
+   "matchCharacterDepthPrompt": false,
+   "matchScenario": false,
+   "matchCreatorNotes": false,
+   "delayUntilRecursion": false,
+   "probability": 100,
+   "useProbability": true,
+   "depth": 4,
+   "outletName": "",
+   "group": "",
+   "groupOverride": false,
+   "groupWeight": 100,
+   "scanDepth": 5,
+   "caseSensitive": false,
+   "matchWholeWords": true,
+   "useGroupScoring": null,
+   "automationId": "",
+   "role": null,
+   "sticky": 0,
+   "cooldown": 0,
+   "delay": 0,
+   "triggers": [],
+   "displayIndex": 17,
    "characterFilter": {
     "isExclude": false,
     "names": [],

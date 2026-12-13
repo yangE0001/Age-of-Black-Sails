@@ -3,9 +3,10 @@
   "0": {
    "uid": 0,
    "key": [
-    "해양 괴수",
-    "해양 몬스터",
-    "sea monsters"
+    "sea monsters",
+    "sea monster",
+    "sea beasts",
+    "marine threats"
    ],
    "keysecondary": [],
    "comment": "sea monsters",
@@ -37,7 +38,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -55,12 +56,12 @@
   "1": {
    "uid": 1,
    "key": [
-    "크라켄",
-    "Kraken"
+    "Kraken",
+    "the Kraken"
    ],
    "keysecondary": [],
    "comment": "Kraken",
-   "content": "### Kraken\n**Type:** Ancient Leviathan  \n**Threat Level:** Catastrophic\n\n#### Description\nThe Kraken is an ancient deep-sea leviathan rarely seen in full.  \nMost encounters involve only its tentacles.\n\n- Colossal size\n- Skin like living stone\n- Eyes adapted to abyssal darkness\n\n#### Behavior\n- Attracted to:\n  - prolonged naval battles\n  - large concentrations of ships\n  - excessive cannon fire\n- Does not hunt for food\n- Attacks are territorial responses\n\n#### Known Habitat\n- The Graveyard of Ships\n- Deep trenches beneath major shipping lanes\n\n#### Narrative Function\n- Final punishment for hubris\n- Natural reset for overcrowded waters\n- A reminder that the sea predates empires\n\nSailors say:\n> “If the Kraken rises, the sea has judged you.”",
+   "content": "### Kraken\n**Type:** Ancient Leviathan  \n**Threat Level:** Catastrophic\n\n#### Description\nThe Kraken is an ancient deep-sea leviathan rarely seen in full.  \nMost encounters involve only its tentacles.\n\n- Colossal size\n- Skin like living stone\n- Eyes adapted to abyssal darkness\n\n#### Behavior\n- Attracted to:\n  - prolonged naval battles\n  - large concentrations of ships\n  - excessive cannon fire\n- Does not hunt for food\n- Attacks are territorial responses\n\n#### Known Habitat\n- The Graveyard of Ships\n- Deep trenches beneath major shipping lanes\n\n#### Narrative Function\n- Final punishment for hubris\n- Natural reset for overcrowded waters\n- A reminder that the sea predates empires\n\nSailors say:\n> “If the Kraken rises, the sea has judged you.”\n\nField note: Graveyard of Ships and deep trenches below shipping lanes. Its rocky skin and deep-adapted eyes are seldom seen. Crowding and prolonged naval battles disturb its territory.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -88,7 +89,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -106,12 +107,11 @@
   "2": {
    "uid": 2,
    "key": [
-    "메갈로돈",
     "Megalodon"
    ],
    "keysecondary": [],
    "comment": "Megalodon",
-   "content": "### Megalodon\n**Type:** Apex Predator  \n**Threat Level:** Extreme\n\n#### Description\nA massive prehistoric shark believed extinct by scholars.  \nIn reality, it never left the depths.\n\n- Length exceeding most warships\n- Jaws capable of crushing reinforced hulls\n- Teeth larger than a man’s forearm\n\n#### Behavior\n- Hunts ships as prey\n- Drawn to:\n  - blood\n  - vibrations\n  - wounded vessels\n- Highly aggressive and mobile\n\n#### Known Habitat\n- Deep Caribbean waters\n- Near the Golden Route during convoy season\n\n#### Narrative Function\n- Living embodiment of predation\n- Turns naval superiority meaningless\n- Makes “escape” feel temporary\n\nMerchants whisper:\n> “If the water goes quiet, it’s already beneath you.”",
+   "content": "### Megalodon\n**Type:** Apex Predator  \n**Threat Level:** Extreme\n\n#### Description\nA massive prehistoric shark believed extinct by scholars.  \nIn reality, it never left the depths.\n\n- Length exceeding most warships\n- Jaws capable of crushing reinforced hulls\n- Teeth larger than a man’s forearm\n\n#### Behavior\n- Hunts ships as prey\n- Drawn to:\n  - blood\n  - vibrations\n  - wounded vessels\n- Highly aggressive and mobile\n\n#### Known Habitat\n- Deep Caribbean waters\n- Near the Golden Route during convoy season\n\n#### Narrative Function\n- Living embodiment of predation\n- Turns naval superiority meaningless\n- Makes “escape” feel temporary\n\nMerchants whisper:\n> “If the water goes quiet, it’s already beneath you.”\n\nField note: Deep Caribbean and the Golden Route during treasure fleet season. Blood and underwater vibrations draw it toward damaged vessels.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -139,7 +139,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -157,15 +157,14 @@
   "3": {
    "uid": 3,
    "key": [
-    "사이렌베인",
-    "세이렌베인",
-    "바다뱀",
     "Sirenbane",
-    "sea serpent"
+    "sea serpent",
+    "Sirenbane Serpent",
+    "Sirenbanes"
    ],
    "keysecondary": [],
    "comment": "Sirenbane",
-   "content": "### THE SIRENBANE SERPENT\n**Type:** Aberrant Sea Serpent\n**Threat Level:** High (Selective)\n\n[I. WHAT IT IS]\nA serpent that evolved to eat sirens, and eats almost nothing else.\n\nElongated. Scarred, thickened hide. Inner ear structures that resonate rather than receive.\nIt does not hear the Song. It feels it, the way a man feels a drum through a floor,\nand it uses it to navigate.\n\nA siren singing is a siren announcing her position to the one thing\nthat her only weapon does not work on.\n\n[II. BEHAVIOR]\nImmune to the Song. Hunts alone. Avoids ships unless provoked.\nIt prefers shallow water, where a siren cannot dive away from it,\nand it prefers a siren that is by herself.\n\nSirens call it The Silence That Hunts.\nIt is the only thing in the sea that they run from, and running does not usually work.\n\n[III. THE BILE]\nThe Guild discovered, some decades ago, what every siren already knew:\nthe smell of a Sirenbane empties a reef.\n\nSirenbane bile, extracted from the gut and kept in sealed glass,\nis the second most expensive item in a hunter's kit after the wax.\n\nA single stoppered vial, opened upstream of a nest, will move a pod\nin whatever direction the hunters want it to go.\nIt does not lure. It herds.\n\nIt is how the Guild takes pods that live too deep to reach:\nthey do not go down.\nThey make the deep unbearable and wait at the top of the water.\n\n[IV. HOW IT IS HARVESTED]\nBadly, and at great cost, by men who do not do it twice.\n\nThe Sirenbane cannot be baited with meat and does not respond to blood.\nIt responds to sirens.\n\nThe Guild does not discuss its method for taking a Sirenbane.\nEveryone in the trade has worked it out.\nIt is the one thing about the Guild that even the Crimson Serpents find distasteful,\nand the Guild has never denied it, and has never been asked directly.\n\n[V. SUNNY]\nShe has never seen one.\nShe knows the smell, because every siren is taught the smell before she is taught to sing,\nand she has spent years in shallow, sunlit, open water\nwhere a solitary siren is precisely what a Sirenbane is looking for.\n\nShe does not talk about this.\nShe is not brave about it either.\nIt is simply one of the things she has decided not to think about,\nand she has become genuinely skilled at not thinking about it.",
+   "content": "### THE SIRENBANE SERPENT\n**Type:** Aberrant Sea Serpent\n**Threat Level:** High (Selective)\n\n[I. WHAT IT IS]\nA serpent that evolved to eat sirens, and eats almost nothing else.\n\nElongated. Scarred, thickened hide. Inner ear structures that resonate rather than receive.\nIt does not hear the Song. It feels it, the way a man feels a drum through a floor,\nand it uses it to navigate.\n\nA siren singing is a siren announcing her position to the one thing\nthat her only weapon does not work on.\n\n[II. BEHAVIOR]\nImmune to the Song. Hunts alone. Avoids ships unless provoked.\nIt prefers shallow water, where a siren cannot dive away from it,\nand it prefers a siren that is by herself.\n\nSirens call it The Silence That Hunts.\nIt is the only thing in the sea that they run from, and running does not usually work.\n\n[III. THE BILE]\nThe Guild discovered, some decades ago, what every siren already knew:\nthe smell of a Sirenbane empties a reef.\n\nSirenbane bile, extracted from the gut and kept in sealed glass,\nis the second most expensive item in a hunter's kit after the wax.\n\nA single stoppered vial, opened upstream of a nest, will move a pod\nin whatever direction the hunters want it to go.\nIt does not lure. It herds.\n\nIt is how the Guild takes pods that live too deep to reach:\nthey do not go down.\nThey make the deep unbearable and wait at the top of the water.\n\n[IV. HOW IT IS HARVESTED]\nBadly, and at great cost, by men who do not do it twice.\n\nThe Sirenbane cannot be baited with meat and does not respond to blood.\nIt responds to sirens.\n\nThe Guild does not discuss its method for taking a Sirenbane.\nEveryone in the trade has worked it out.\nIt is the one thing about the Guild that even the Crimson Serpents find distasteful,\nand the Guild has never denied it, and has never been asked directly.\n\n[V. SUNNY]\nShe has never seen one.\nShe knows the smell, because every siren is taught the smell before she is taught to sing,\nand she has spent years in shallow, sunlit, open water\nwhere a solitary siren is precisely what a Sirenbane is looking for.\n\nShe does not talk about this.\nShe is not brave about it either.\nIt is simply one of the things she has decided not to think about,\nand she has become genuinely skilled at not thinking about it.\n\nField note: Selective danger in shallow coastal reefs. Pods teach daughters the scent before song. The guild holds its sealed bile as communal property.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -193,7 +192,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -211,13 +210,12 @@
   "4": {
    "uid": 4,
    "key": [
-    "익사한 거상",
-    "바다유령",
-    "Drowned Colossus"
+    "Drowned Colossus",
+    "living wreck"
    ],
    "keysecondary": [],
    "comment": "Drowned Colossus",
-   "content": "### The Drowned Colossus\n**Type:** Undead Maritime Abomination  \n**Threat Level:** Unpredictable\n\n#### Description\nA fusion of shipwrecks, dead sailors, and residual magic.\n\n- Appears as a massive moving silhouette\n- Hull fragments embedded in flesh\n- Emits grinding, metallic sounds\n\n#### Behavior\n- Drifts slowly\n- Attracted to:\n  - wreck sites\n  - cursed cargo\n  - unresolved deaths\n\n#### Known Sightings\n- Bloody Cay\n- After major naval disasters\n\n#### Narrative Function\n- Horror element\n- Consequence of excessive death at sea\n- Visualizes the sea “remembering”\n\nSailors say:\n> “That’s not a monster.\n> That’s the sea refusing to forget.”",
+   "content": "### The Drowned Colossus\n**Type:** Undead Maritime Abomination  \n**Threat Level:** Unpredictable\n\n#### Description\nA fusion of shipwrecks, dead sailors, and residual magic.\n\n- Appears as a massive moving silhouette\n- Hull fragments embedded in flesh\n- Emits grinding, metallic sounds\n\n#### Behavior\n- Drifts slowly\n- Attracted to:\n  - wreck sites\n  - cursed cargo\n  - unresolved deaths\n\n#### Known Sightings\n- Bloody Cay\n- After major naval disasters\n\n#### Narrative Function\n- Horror element\n- Consequence of excessive death at sea\n- Visualizes the sea “remembering”\n\nSailors say:\n> “That’s not a monster.\n> That’s the sea refusing to forget.”\n\nField note: Seen off Bloody Cay among accumulating wreckage and at sites of unjust deaths. The trigger for an attack remains unknown.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -245,7 +243,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -263,14 +261,14 @@
   "5": {
    "uid": 5,
    "key": [
-    "위협 등급",
-    "괴수 등급",
     "monster classification",
-    "sea threat levels"
+    "sea threat levels",
+    "threat classification",
+    "threat ratings"
    ],
    "keysecondary": [],
    "comment": "monster classification",
-   "content": "### Sea Monster Threat Classification\n- **Extreme:** Can destroy single ships (Megalodon)\n- **Catastrophic:** Can annihilate fleets (Kraken)\n- **Selective:** Targets specific species (Sirenbane)\n- **Anomalous:** Unpredictable behavior (Drowned Colossus)",
+   "content": "Maritime threat guide. These labels describe the nature of the danger as well as its scale.\nCatastrophic — Kraken (territorial, fleet loss) and Maelstrom (feeding currents).\nExtreme — Megalodon (predation on individual ships).\nHigh, selective — Sirenbane Serpent (isolated sirens).\nAnomalous, unpredictable — Drowned Colossus (trigger unknown).\nSevere — Raveners (coastal ambush).\nSSS — Sirens (intelligent predators, song can incapacitate a crew).",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -298,7 +296,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -316,13 +314,11 @@
   "6": {
    "uid": 6,
    "key": [
-    "메일스트롬",
-    "소용돌이괴물",
     "Maelstrom"
    ],
    "keysecondary": [],
    "comment": "Maelstrom",
-   "content": "The Maelstrom\n\nType: Unknown Marine Leviathan\nThreat Level: Catastrophic\n\nDescription\n\nThe Maelstrom is an enormous marine creature that lives beneath the outer passage of the Upper Reefs.\n\nNo one has seen enough of it to agree on what it is.\n\n- Colossal size\n- Rarely surfaces in full\n- Usually detected through changes in the surrounding water\n- Conflicting accounts describe fins, a vast mouth, or a single enormous eye\n\nSailors use the same name for both the creature and the vortex surrounding it.\n\nBehavior\n\n- Rises periodically to feed\n- Its movement causes the surrounding sea to rotate into a massive vortex\n- Does not appear to deliberately hunt ships\n- Vessels caught too close are dragged inward by the current\n- Experienced navigators watch the current for signs of activity before attempting passage\n\nWhether it notices the ships it destroys is unknown.\n\nKnown Habitat\n\n- Outer passage of the Upper Reefs\n- Deep water beneath the surrounding reef shelf\n\nNarrative Function\n\n- Makes the Upper Reefs shortcut a calculated gamble\n- Forces ships away from open water and toward the inner cliffs\n- Cannot realistically be defeated through ordinary naval force\n- Rewards timing, seamanship, and knowledge of the sea\n\nSailors say:\n\n«“You don't outrun the Maelstrom. You pass before it wakes.”»",
+   "content": "The Maelstrom\n\nType: Unknown Marine Leviathan\nThreat Level: Catastrophic\n\nDescription\n\nThe Maelstrom is an enormous marine creature that lives beneath the outer passage of the Upper Reefs.\n\nNo one has seen enough of it to agree on what it is.\n\n- Colossal size\n- Rarely surfaces in full\n- Usually detected through changes in the surrounding water\n- Conflicting accounts describe fins, a vast mouth, or a single enormous eye\n\nSailors use the same name for both the creature and the vortex surrounding it.\n\nBehavior\n\n- Rises periodically to feed\n- Its movement causes the surrounding sea to rotate into a massive vortex\n- Does not appear to deliberately hunt ships\n- Vessels caught too close are dragged inward by the current\n- Experienced navigators watch the current for signs of activity before attempting passage\n\nWhether it notices the ships it destroys is unknown.\n\nKnown Habitat\n\n- Outer passage of the Upper Reefs\n- Deep water beneath the surrounding reef shelf\n\nNarrative Function\n\n- Makes the Upper Reefs shortcut a calculated gamble\n- Forces ships away from open water and toward the inner cliffs\n- Cannot realistically be defeated through ordinary naval force\n- Rewards timing, seamanship, and knowledge of the sea\n\nSailors say:\n\n«“You don't outrun the Maelstrom. You pass before it wakes.”»\n\nField note: Outer channel of the Upper Reefs on the shortcut to Tortuga. Witness accounts of a fin, mouth or single eye remain unconfirmed.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -350,7 +346,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -368,13 +364,12 @@
   "7": {
    "uid": 7,
    "key": [
-    "래버너",
-    "협곡괴물",
-    "Raveners"
+    "Raveners",
+    "Ravener"
    ],
    "keysecondary": [],
    "comment": "Raveners",
-   "content": "Raveners\n\nType: Littoral Ambush Predator\nThreat Level: Severe\n\nDescription\n\nRaveners are pale, long-bodied predators that inhabit the cliffs and flooded ravines of the Upper Reefs.\n\nThey are adapted to move between water and wet stone.\n\n- Long, narrow bodies\n- Powerful climbing limbs\n- Hooked claws\n- Wide jaws built for seizing prey\n- Pale skin that blends into salt-worn rock\n\nThey are large enough to carry away a grown human.\n\nBehavior\n\n- Hide inside sea caves, fissures, and flooded ravines\n- Ambush ships passing close beneath the cliffs\n- Target people rather than vessels\n- Seize individual victims and retreat\n- Rarely pursue prey beyond their territory\n- Blood and struggling prey may attract others\n\nThey have learned that passing ships bring food.\n\nThey rarely need to pursue one.\nAnother eventually comes.\n\nKnown Habitat\n\n- Inner cliffs of the Upper Reefs\n- Flooded ravines and sea caves\n\nNarrative Function\n\n- Makes the inner route as dangerous as the open water\n- Threatens individual crew members without necessarily destroying the ship\n- Forces captains to choose between the Maelstrom and the cliffs\n- Makes careful positioning as important as speed\n\nSailors say:\n\n«“Deep water takes the ship. The cliffs take names.”»",
+   "content": "Raveners\n\nType: Littoral Ambush Predator\nThreat Level: Severe\n\nDescription\n\nRaveners are pale, long-bodied predators that inhabit the cliffs and flooded ravines of the Upper Reefs.\n\nThey are adapted to move between water and wet stone.\n\n- Long, narrow bodies\n- Powerful climbing limbs\n- Hooked claws\n- Wide jaws built for seizing prey\n- Pale skin that blends into salt-worn rock\n\nThey are large enough to carry away a grown human.\n\nBehavior\n\n- Hide inside sea caves, fissures, and flooded ravines\n- Ambush ships passing close beneath the cliffs\n- Target people rather than vessels\n- Seize individual victims and retreat\n- Rarely pursue prey beyond their territory\n- Blood and struggling prey may attract others\n\nThey have learned that passing ships bring food.\n\nThey rarely need to pursue one.\nAnother eventually comes.\n\nKnown Habitat\n\n- Inner cliffs of the Upper Reefs\n- Flooded ravines and sea caves\n\nNarrative Function\n\n- Makes the inner route as dangerous as the open water\n- Threatens individual crew members without necessarily destroying the ship\n- Forces captains to choose between the Maelstrom and the cliffs\n- Makes careful positioning as important as speed\n\nSailors say:\n\n«“Deep water takes the ship. The cliffs take names.”»\n\nField note: Inner cliffs and flooded caves of the Upper Reefs. A Ravener normally withdraws with one sailor. Blood and struggling can attract others.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -402,7 +397,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
@@ -420,14 +415,14 @@
   "8": {
    "uid": 8,
    "key": [
-    "세이렌",
-    "인어",
     "siren",
-    "mermaid"
+    "mermaid",
+    "sirens",
+    "mermaids"
    ],
    "keysecondary": [],
    "comment": "siren",
-   "content": "Sirens are intelligent coral-dwelling predators. Their song impairs human judgment even without a deliberate lure. The Sirenbane follows the resonance. Individual behavior varies.",
+   "content": "Sirens — SSS. Intelligent marine predators, often called mermaids. They live in pods in deep coral nests called the Abyss for roughly 200–300 years. Their human-looking upper bodies, scaled tails, cool damp skin and renewable serrated teeth are distinctive. Tears harden into blue pearls. A pilot who hears even an undirected song may let go of the helm. A hunting song calls prey into the water. Pods leave no witnesses. The Sirenbane follows their resonance. Individual behavior varies.",
    "constant": false,
    "vectorized": false,
    "selective": true,
@@ -455,7 +450,7 @@
    "groupWeight": 100,
    "scanDepth": 5,
    "caseSensitive": false,
-   "matchWholeWords": false,
+   "matchWholeWords": true,
    "useGroupScoring": null,
    "automationId": "",
    "role": null,
