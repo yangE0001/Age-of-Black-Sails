@@ -7,7 +7,7 @@ if (!response?.ok) {
 const data = await response.json();
 const {countries, factions, other, albionTopics, archivePlates} = data;
 const nationCoverImages = data.covers;
-const records = await fetch('./data/records.json').then(r => r.json());
+const records = await fetch('./data/records.json?v=artes-1').then(r => r.json());
 const rootRecord = '38b6daa83b13803f80d9c65428138e43';
 const countryNames = {albion:'ALBION EMPIRE',espada:'KINGDOM OF ESPADA',valen:'VALEN MARITIME',boregne:'ROYAUME DE',ashkari:'ASHUKARI SULTANATE',nevado:'GRAND DUCHY',silvaren:'SILVAREN |'};
 function recordId(prefix) {
