@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0b0d0d">
 <title>AGE OF BLACK SAILS</title>
-<link rel="stylesheet" href="css/site.css?v=pen-1">
+<link rel="stylesheet" href="css/site.css?v=bestiary-1">
 </head>
 <body>
 <header class="masthead shell">
@@ -36,9 +36,125 @@
     </div></div><div class="map-hint"><span>지도 위 나라와 해역에 마우스를 올려 보세요. 모바일에서는 지도 위의 나라나 해역을 탭하세요.</span><span>✧  Explore the known world</span></div>
   </section>
 </div>
-<section class="view" id="caribbean"><div class="shell"><div class="crumb"><button data-zoom-out>세계 지도로 돌아가기</button> / <b>카리브해</b></div><button class="zoom-out" data-zoom-out>〈 세계지도로 줌아웃</button><span class="small-label">The heart of the age</span><h1 class="view-title">THE <em>CARIBBEAN</em> SEA</h1><p class="view-sub">제국의 통제력이 약해지는 바다. 해역은 해적 세력으로, 어느 섬이든 토르투가와 길드 안내로 이어진다.</p>
-  <div class="sea-map" aria-label="카리브해 확대 지도"><div class="sea-image"></div><button class="sea-zone" data-go="factions"><span><strong>Caribbean Sea</strong><small>해역 탐색 · 해적 세력 보기</small></span></button><button class="island a" data-go="islands">토르투가</button><button class="island b" data-go="islands">서쪽 섬들</button><button class="island c" data-go="islands">남쪽 섬들</button></div><p class="sea-note">✦ 섬 표시는 화면 동선을 확인하기 위한 목업용 위치입니다. 실제 섬 좌표는 최종 지도 기준으로 맞춥니다.</p>
+<section class="view" id="caribbean"><div class="shell"><div class="crumb"><button data-zoom-out>세계 지도로 돌아가기</button> / <b>카리브해</b></div><button class="zoom-out" data-zoom-out>〈 세계지도로 줌아웃</button><span class="small-label">The heart of the age</span><h1 class="view-title">THE <em>CARIBBEAN</em> SEA</h1><p class="view-sub">바다를 누르면 해양 괴수 도감이, 해적기를 누르면 해적 세력의 기록이 열린다. 섬에서는 토르투가와 길드를 살펴볼 수 있다.</p>
+  <div class="sea-map" aria-label="카리브해 확대 지도"><div class="sea-image"></div>
+    <button class="sea-zone" data-go="bestiary"><span><strong>Caribbean Sea</strong><small>해양 괴수 도감　›</small></span></button>
+    <button class="island a" data-go="islands">토르투가</button>
+    <button class="island pirates" data-go="factions">해적 세력</button>
+    <button class="island archipelago" data-go="islands">카리브 제도</button>
+  </div>
+  <button class="nation-link" data-zoom-out>‹ 세계 지도로 돌아가기</button>
+  
 </div></section>
+<section class="view" id="bestiary">
+  <div class="shell">
+    <div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <b>해양 괴수 도감</b></div>
+    <header class="section-head" id="beast-index">
+      <span class="small-label">The Bestiary</span>
+      <h1 class="view-title">해양 괴수 도감</h1>
+      <div class="rule"></div>
+    </header>
+    <nav aria-label="괴수 목차">
+      <button data-scroll="beast-kraken">Ⅰ　크라켄</button>
+      <button data-scroll="beast-megalodon">Ⅱ　메갈로돈</button>
+      <button data-scroll="beast-sirenbane">Ⅲ　사이렌베인</button>
+      <button data-scroll="beast-colossus">Ⅳ　익사한 거상</button>
+      <button data-scroll="beast-maelstrom">Ⅴ　메일스트롬</button>
+      <button data-scroll="beast-raveners">Ⅵ　래버너</button>
+    </nav>
+    <article id="beast-kraken">
+      <h2><span>Ⅰ. KRAKEN</span> 크라켄</h2>
+      <img src="assets/kraken.webp" width="1200" height="800" loading="lazy" alt="범선을 에워싼 촉수와 빨판 관찰도">
+      <blockquote>“크라켄이 떠올랐다면, 바다가 그대에게 심판을 내린 것이다.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>고대 심해 거수</dd></div>
+        <div><dt>위험도</dt><dd>재앙급</dd></div>
+        <div><dt>목격 해역</dt><dd>선박의 무덤과 항로 밑 해구</dd></div>
+        <div><dt>위협 원인</dt><dd>영역 침범</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>살아 있는 바위처럼 단단한 피부와 심해의 어둠에 적응한 눈을 지녔다. 온전한 모습을 본 사람은 극히 드물다. 생존자의 증언은 대부분 수면 위로 솟아오른 촉수에 집중된다.</p>
+      <h3>생태 및 습성</h3>
+      <p>한 해역에 배가 몰리거나 해전이 길어져 포성이 거듭되면 나타난다. 선박을 공격하는 이유는 자신의 영역을 지키기 위해서다. 한 개체가 함대 전체를 침몰시킬 수 있다.</p>
+    </article>
+    <article id="beast-megalodon">
+      <h2><span>Ⅱ. MEGALODON</span> 메갈로돈</h2>
+      <img src="assets/megalodon.webp" width="1200" height="800" loading="lazy" alt="범선 아래를 지나는 상어의 그림자와 이빨">
+      <blockquote>“바다가 갑자기 조용해졌다면, 이미 네 발밑에 있는 거다.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>최상위 포식자</dd></div>
+        <div><dt>위험도</dt><dd>극심</dd></div>
+        <div><dt>목격 해역</dt><dd>카리브해 심해와 황금 항로</dd></div>
+        <div><dt>위협 원인</dt><dd>포식</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>학자들이 오래전 멸종했다고 여긴 고대 상어다. 몸길이는 웬만한 전함보다 길고, 이빨 하나가 성인의 팔뚝보다 크다. 보강한 선체도 그 턱에 부서진다.</p>
+      <h3>생태 및 습성</h3>
+      <p>피와 수중 진동을 감지해 빠르게 접근한다. 특히 손상된 배를 먹잇감으로 쫓는다. 에스파다의 보물선단이 움직이는 철이면 황금 항로에서도 목격된다.</p>
+    </article>
+    <article id="beast-sirenbane">
+      <h2><span>Ⅲ. THE SIRENBANE SERPENT</span> 사이렌베인</h2>
+      <img src="assets/sirenbane.webp" width="1200" height="800" loading="lazy" alt="얕은 산호초를 지나는 바다뱀과 밀봉한 담즙병">
+      <blockquote>“사냥하는 침묵. 세이렌은 이 뱀을 그렇게 부른다.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>세이렌의 천적</dd></div>
+        <div><dt>위험도</dt><dd>높음 · 선택적</dd></div>
+        <div><dt>목격 해역</dt><dd>얕은 연안과 산호초</dd></div>
+        <div><dt>위협 원인</dt><dd>세이렌 포식</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>기다란 몸을 덮은 두꺼운 가죽에는 흉터가 많다. 특수한 내이로 노래의 진동을 느낀다. 세이렌의 노래에 홀리지 않으며, 오히려 그 울림을 따라 노래의 주인을 찾아낸다.</p>
+      <h3>생태 및 습성</h3>
+      <p>홀로 사냥하며 깊이 잠수할 수 없는 얕은 물에서 무리와 떨어진 세이렌을 노린다. 피와 고기에는 반응하지 않고 자극하지 않는 한 배를 피한다. 세이렌은 노래를 배우기 전부터 이 뱀의 냄새를 익힌다. 사냥꾼 길드는 그 냄새를 지닌 담즙을 밀봉해 공동 자산으로 관리한다.</p>
+    </article>
+    <article id="beast-colossus">
+      <h2><span>Ⅳ. THE DROWNED COLOSSUS</span> 익사한 거상</h2>
+      <img src="assets/colossus.webp" width="1200" height="800" loading="lazy" alt="안개 속에 뒤엉킨 거대한 인영과 부서진 돛대">
+      <blockquote>“저건 괴물이 아니야. 바다가 잊기를 거부하는 거지.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>해양 언데드 복합체</dd></div>
+        <div><dt>위험도</dt><dd>예측 불가</dd></div>
+        <div><dt>목격 해역</dt><dd>블러디 케이와 해난 사고 해역</dd></div>
+        <div><dt>위협 원인</dt><dd>불명</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>난파선과 익사자, 바다에 남은 마력이 뒤엉켜 생겨났다. 멀리서 보면 거대한 그림자가 떠가는 듯하다. 살갗에 선체 파편이 박혀 있고 움직일 때마다 금속이 갈리는 소리가 난다.</p>
+      <h3>생태 및 습성</h3>
+      <p>난파 지점과 저주받은 화물, 억울한 죽음이 남은 곳을 향해 천천히 표류한다. 잔해와 시신이 쌓이는 무인도 블러디 케이에서 목격됐다. 무엇이 공격을 유발하는지는 알려지지 않았다.</p>
+    </article>
+    <article id="beast-maelstrom">
+      <h2><span>Ⅴ. THE MAELSTROM</span> 메일스트롬</h2>
+      <img src="assets/maelstrom.webp" width="1200" height="800" loading="lazy" alt="소용돌이와 목격자들이 따로 그린 눈과 지느러미">
+      <blockquote>“메일스트롬을 따돌릴 수는 없다. 깨어나기 전에 지나가는 거지.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>미확인 심해 거수</dd></div>
+        <div><dt>위험도</dt><dd>재앙급</dd></div>
+        <div><dt>목격 해역</dt><dd>상부 산호초 외곽 수로</dd></div>
+        <div><dt>위협 원인</dt><dd>먹이 활동에 따른 급류</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>뱃사람들은 거대한 소용돌이와 그 아래 사는 생물을 같은 이름으로 부른다. 누군가는 지느러미를, 누군가는 거대한 입이나 눈 하나를 봤다고 한다. 전신의 생김새는 여전히 수수께끼다.</p>
+      <h3>생태 및 습성</h3>
+      <p>먹이를 찾아 주기적으로 떠오를 때 바닷물이 회전하며 주변의 배를 끌어당긴다. 자신이 침몰시킨 배를 알아차리는지도 불분명하다. 토르투가로 가는 지름길을 택한 항해사들은 수로에 들기 전 해류부터 살핀다.</p>
+    </article>
+    <article id="beast-raveners">
+      <h2><span>Ⅵ. RAVENERS</span> 래버너</h2>
+      <img src="assets/raveners.webp" width="1200" height="800" loading="lazy" alt="절벽에 거꾸로 매달린 래버너와 갈고리발톱">
+      <blockquote>“깊은 바다는 배를 가져가고, 절벽은 사람의 이름을 가져간다.”</blockquote>
+      <dl>
+        <div><dt>분류</dt><dd>연안 매복 포식자</dd></div>
+        <div><dt>위험도</dt><dd>심각</dd></div>
+        <div><dt>목격 해역</dt><dd>상부 산호초 내측 절벽과 해식동굴</dd></div>
+        <div><dt>위협 원인</dt><dd>선원 포식</dd></div>
+      </dl>
+      <h3>외형 및 특징</h3>
+      <p>길고 좁은 몸과 소금에 깎인 바위처럼 창백한 피부를 지녔다. 힘센 사지와 갈고리발톱으로 젖은 암벽을 오가며, 넓은 턱으로 성인 한 명을 통째로 낚아챌 수 있다.</p>
+      <h3>생태 및 습성</h3>
+      <p>물에 잠긴 협곡과 동굴에 숨어 배가 절벽 아래로 지나기를 기다린다. 한 사람을 낚아채면 곧장 돌아간다. 피와 몸부림에 다른 개체가 모이기도 한다. 영역 밖까지 쫓아가는 일은 드물다. 기다리면 다음 배가 오기 때문이다.</p>
+    </article>
+    <button class="nation-link" data-go="caribbean">‹ 카리브해 지도로 돌아가기</button>
+  </div>
+</section>
 <section class="view" id="factions"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <b>해적 세력</b></div><span class="small-label">Flags of the Caribbean</span><h1 class="view-title">PIRATE <em>FACTIONS</em></h1><p class="view-sub">깃발과 한 문장으로 훑고, 원하는 세력을 눌러 상세로 들어가는 세로 목록.</p><div class="list-paper texture"><p class="note">The sea remembers every flag it has swallowed.</p><div id="faction-list"></div></div></div></section>
 <section class="view" id="islands"><div class="shell"><div class="crumb"><button data-go="home" data-scroll="atlas">세계 지도</button> / <button data-go="caribbean">카리브해</button> / <b>섬과 길드</b></div><span class="small-label">The islands · 항구와 조직</span><h1 class="view-title">TORTUGA <em>&amp; GUILDS</em></h1><p class="view-sub">카리브해의 섬을 누르면 이 목차가 열린다. 토르투가와 항구에 얽힌 조직을 한눈에 찾는 페이지.</p><div class="list-paper texture"><p class="note">At the docks, everything has a price.</p><button class="list-row" data-detail="tortuga"><span class="flag gold"><img src="assets/tortuga-flag.webp" alt="토르투가의 거북이 깃발"></span><span class="row-body"><strong>Tortuga · 토르투가</strong><span>해적과 밀수업자, 사냥꾼이 드나드는 무법의 자유항.</span></span><span class="row-end">항구 보기</span></button><button class="list-row" data-detail="hunter"><span class="flag guild"><img src="assets/hunters-guild-flag.webp" alt="사냥꾼 길드의 인어 문장"></span><span class="row-body"><strong>Hunters' Guild · 해양 사냥꾼 길드</strong><span>해양 사냥과 거래를 중심으로 움직이는 조직.</span></span><span class="row-end">길드 보기</span></button><button class="list-row" data-detail="ledger"><span class="flag grey"><span class="mark">✒</span></span><span class="row-body"><strong>Salt Ledger · 소금장부</strong><span>토르투가에서 활동하는 길드. 상세 소개 자리.</span></span><span class="row-end">길드 보기</span></button></div></div></section>
 <section class="view" id="country"><div class="shell"><div class="crumb"><button data-zoom-out>세계 지도로 돌아가기</button> / <b id="country-crumb">나라</b></div><button class="zoom-out" data-zoom-out>〈 세계지도로 줌아웃</button><span class="small-label">A closer look · 국가 확대</span><h1 class="view-title" id="country-title"></h1><div class="country-layout"><div class="country-frame"><div class="country-map" id="country-map" role="img" aria-label="선택한 나라 확대 지도"></div><div class="city-atlas" id="albion-city-atlas" hidden><img src="assets/albion-city-map.webp" alt="알비온의 본토 지도와 일곱 도시" width="1122" height="1402" decoding="async"><div id="city-hotspots"></div></div><div class="country-label"><span>SELECTED COUNTRY · 선택한 나라</span><strong id="country-map-label"></strong></div></div><aside class="country-summary texture" id="country-summary" aria-label="국가 간략 소개"><span class="small-label">COUNTRY · 나라 소개</span><div class="country-summary-head"><img id="country-summary-flag" class="country-summary-flag" alt="알비온 국기" hidden><h2 id="country-summary-title"></h2></div><p id="country-summary-text"></p><div id="city-directory" hidden><h3>주요 도시</h3><nav id="city-links" aria-label="주요 지역"></nav></div><button id="nation-page-button" class="nation-link">국가 상세 보기</button></aside></div><p class="sea-note">도시 이름이나 표식을 누르면 해당 지역의 기록을 읽을 수 있습니다.</p></div></section>
@@ -142,7 +258,7 @@
   <div class="viewer-stage" id="viewer-stage"><img id="viewer-image" alt=""></div>
 </dialog>
 <footer class="site-foot shell"><span>✧ &nbsp; AGE OF BLACK SAILS</span><span>세계관 설정집</span></footer>
-<script src="js/app.js?v=docks-2" type="module"></script>
+<script src="js/app.js?v=bestiary-1" type="module"></script>
 
 </body>
 </html>

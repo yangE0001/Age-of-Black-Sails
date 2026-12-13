@@ -33,13 +33,13 @@
   .view-title{font:normal clamp(46px,6vw,91px)/1 var(--serif);margin:0;color:#ead9ba;letter-spacing:-.04em}.view-title em{color:#c9a56a;font-weight:normal}.view-sub{margin:20px 0 45px;color:#cbb899;max-width:650px;font-size:17px}.view .small-label{margin-bottom:20px;display:block}
   .sea-map{height:min(630px,57vw);min-height:360px;position:relative;overflow:hidden;border:12px solid #c6a777;background:#ccb28a;box-shadow:0 25px 55px #000c}.sea-map .sea-image{position:absolute;inset:0;background-image:url('../assets/world-map.jpg');background-size:380% auto;background-position:0% 45%;filter:saturate(.75);transform:scale(1.02)}.sea-map:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 65px #45322585}
   .sea-zone{position:absolute;z-index:2;top:18%;left:36%;width:47%;height:57%;border:1px solid #5b402677;border-radius:50%;background:#decba428;color:#292219;display:grid;place-items:center;text-align:center;transition:.2s}.sea-zone:hover{background:#e7d2a8aa;box-shadow:0 0 0 12px #f1e2c943}.sea-zone strong{display:block;font:italic clamp(20px,2.4vw,34px) var(--serif)}.sea-zone small{display:block;font-size:13px}
-  .island{position:absolute;z-index:3;display:grid;place-items:center;background:#1c1b19e8;color:#e8d6b0;border:1px solid #d0ad76;padding:9px 15px;transform:translate(-50%,-50%);white-space:nowrap;box-shadow:0 5px 20px #0007;transition:.2s}.island:hover{background:#7b4d30;transform:translate(-50%,-50%) scale(1.05)}.island:before{content:"✦";position:absolute;bottom:100%;font-size:23px;color:#593820}.island.a{left:57%;top:28%}.island.b{left:70%;top:72%}.island.c{left:87%;top:79%}.sea-note{margin:25px 0;color:#b9a580;font-size:14px}
+  .island{position:absolute;z-index:3;display:grid;place-items:center;background:#1c1b19e8;color:#e8d6b0;border:1px solid #d0ad76;padding:9px 15px;transform:translate(-50%,-50%);white-space:nowrap;box-shadow:0 5px 20px #0007;transition:.2s}.island:hover{background:#7b4d30;transform:translate(-50%,-50%) scale(1.05)}.island:before{content:"✦";position:absolute;bottom:100%;font-size:23px;color:#593820}.island.a{left:24%;top:28%}
   .list-paper{background:linear-gradient(135deg,#ead9b7,#c4a77b);color:#30251b;padding:clamp(22px,4.6vw,66px);border:12px solid #9f8054;box-shadow:0 20px 60px #000c}.list-paper .note{font:italic 18px var(--serif);color:#745638;margin:0 0 28px}.list-paper .list-row{width:100%;display:flex;gap:clamp(17px,3vw,36px);align-items:center;padding:18px 10px;border:0;border-top:1px solid #8a6e4a;background:none;color:#33271e;text-align:left;transition:background .18s}.list-paper .list-row:last-child{border-bottom:1px solid #8a6e4a}.list-paper .list-row:hover{background:#fff3d359}.row-body{flex:1;min-width:0}.row-body strong{display:block;font:normal clamp(19px,2vw,27px) var(--serif);letter-spacing:.025em}.row-body span{font-size:15px;color:#5b4430}.row-end{font:italic 13px var(--serif);color:#75553c;white-space:nowrap}.flag{width:105px;height:72px;flex:0 0 105px;display:grid;place-items:center;position:relative;overflow:hidden;color:#d8c49d;background:#171719;box-shadow:2px 5px 8px #3b291c70,inset 0 0 0 2px #816a4b;clip-path:polygon(0 0,100% 0,98% 88%,89% 100%,76% 94%,62% 100%,46% 94%,29% 99%,14% 93%,0 100%)}.flag:before{content:"";position:absolute;inset:5px;border:1px solid #987b51aa;clip-path:inherit}.flag .mark{font:35px var(--serif);position:relative;line-height:1}.flag.red{background:#401819;color:#e4c1a3}.flag.gold{background:#3a2b17;color:#e1c77f}.flag.grey{background:#343a3a;color:#d0d0c5}.flag.blue{background:#15282b;color:#b9d1c9}.flag.navy{background:#151b30;color:#d9c6a6}.flag.guild{background:#182a47;color:#d4c9a8}
   .detail{display:grid;grid-template-columns:250px 1fr;gap:clamp(30px,7vw,100px);padding:60px;background:linear-gradient(135deg,#e9d8b5,#bea176);color:#31271d;border:12px solid #9e8056;box-shadow:0 25px 50px #000c}.detail .flag{width:220px;height:160px}.detail .flag .mark{font-size:85px}.detail h2{font:normal clamp(32px,4vw,61px)/1.1 var(--serif);margin:0 0 25px}.detail p{font-size:19px;line-height:1.9;max-width:620px}.detail .disclaimer{font-size:13px;color:#73573d;margin-top:35px}
   .territories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.territory{border:1px solid #6b5739;background:#d8c199;color:#30251b;padding:27px;text-align:left;min-height:130px;transition:.2s}.territory:hover{background:#f2dcb5;transform:translateY(-3px)}.territory strong{display:block;font:italic 30px var(--serif)}.territory span{font-size:14px}.territory-tag{display:inline-block;color:#825c37;font:12px var(--serif);letter-spacing:.15em;margin-bottom:9px}
   .site-foot{border-top:1px solid #584d3b;display:flex;justify-content:space-between;gap:15px;padding:34px 0 55px;color:#988769;font:13px var(--serif)}
-  @media(max-width:850px){.masthead{height:70px}.proof{display:none}.nav{gap:7px;font-size:11px}.nav button{padding:4px}.brand{font-size:12px;letter-spacing:.06em}.brand .rose{font-size:26px}.hero .shell{grid-template-columns:1fr;min-height:690px;padding-top:90px}.hero h1{font-size:clamp(58px,14vw,105px)}.hero-art{display:none}.chapters{grid-template-columns:1fr}.chapter{min-height:0;padding:27px 8px}.chapter+.chapter{border-left:none;border-top:1px solid #a88a5e}.overview{padding:40px 0 90px}.atlas-section{padding-bottom:100px}.map-stage{aspect-ratio:1.45}.map-stage>img{object-fit:cover}.hotspot{font-size:12px;min-width:40px;min-height:35px}.map-hint{display:block}.map-hint span{display:block}.sea-map{height:550px}.sea-map .sea-image{background-size:auto 100%;background-position:14% center}.sea-zone{left:36%;top:32%;width:55%;height:36%}.island.a{left:26%;top:30%}.island.b{left:50%;top:78%}.island.c{left:77%;top:79%}.detail{grid-template-columns:1fr;padding:32px}.territories{grid-template-columns:1fr}}
-  @media(max-width:540px){.nav button:nth-child(2){display:none}.nav{font-size:10px}.hero .shell{min-height:630px}.hero h1{margin:30px 0}.hero .script{font-size:25px}.folio{padding:40px 30px}.folio-lead{font-size:17px}.folio .section-head h2{font-size:37px}.atlas-frame{padding:7px}.atlas-frame:before,.atlas-frame:after{display:none}.map-stage{aspect-ratio:1.15}.map-stage>img{object-position:36%}.hotspot:not(.caribbean){display:none}.hotspot.caribbean{left:30%;top:52%;width:44%;height:58%;font-size:12px}.map-hint{font-size:12px}.view{padding-top:35px}.view-title{font-size:46px}.list-paper{padding:19px;border-width:7px}.list-paper .list-row{gap:14px}.flag{width:74px;height:56px;flex-basis:74px}.flag .mark{font-size:26px}.row-body strong{font-size:18px}.row-body span{font-size:13px}.row-end{display:none}.sea-map{border-width:7px}.sea-zone small{display:none}.island{font-size:12px;padding:7px}.site-foot{display:block}}
+  @media(max-width:850px){.masthead{height:70px}.proof{display:none}.nav{gap:7px;font-size:11px}.nav button{padding:4px}.brand{font-size:12px;letter-spacing:.06em}.brand .rose{font-size:26px}.hero .shell{grid-template-columns:1fr;min-height:690px;padding-top:90px}.hero h1{font-size:clamp(58px,14vw,105px)}.hero-art{display:none}.chapters{grid-template-columns:1fr}.chapter{min-height:0;padding:27px 8px}.chapter+.chapter{border-left:none;border-top:1px solid #a88a5e}.overview{padding:40px 0 90px}.atlas-section{padding-bottom:100px}.map-stage{aspect-ratio:1.45}.map-stage>img{object-fit:cover}.hotspot{font-size:12px;min-width:40px;min-height:35px}.map-hint{display:block}.map-hint span{display:block}.sea-map{height:550px}.sea-map .sea-image{background-size:auto 100%;background-position:14% center}.sea-zone{left:36%;top:32%;width:55%;height:36%}.island.a{left:26%;top:30%}.detail{grid-template-columns:1fr;padding:32px}.territories{grid-template-columns:1fr}}
+  @media(max-width:540px){.nav button:nth-child(2){display:none}.nav{font-size:10px}.hero .shell{min-height:630px}.hero h1{margin:30px 0}.hero .script{font-size:25px}.folio{padding:40px 30px}.folio-lead{font-size:17px}.folio .section-head h2{font-size:37px}.atlas-frame{padding:7px}.atlas-frame:before,.atlas-frame:after{display:none}.map-stage{aspect-ratio:1.15}.map-stage>img{object-position:36%}.hotspot:not(.caribbean){display:none}.hotspot.caribbean{left:30%;top:52%;width:44%;height:58%;font-size:12px}.map-hint{font-size:12px}.view{padding-top:35px}.view-title{font-size:46px}.list-paper{padding:19px;border-width:7px}.list-paper .list-row{gap:14px}.flag{width:74px;height:56px;flex-basis:74px}.flag .mark{font-size:26px}.row-body strong{font-size:18px}.row-body span{font-size:13px}.row-end{display:none}.sea-map{border-width:7px}.island{font-size:12px;padding:7px}.site-foot{display:block}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
   /* Revised landing and archive navigation */
@@ -107,27 +107,22 @@
     .folio .section-head{padding:0 0 26px}
     .folio .section-head .small-label{font-size:12px;letter-spacing:.12em}
     .folio .section-head h2{font-style:normal;font-size:clamp(30px,8.5vw,42px);line-height:1.12;letter-spacing:-.055em}
-    @font-face {
-      font-family: "Black Sails Journal";
-      src: url("../assets/journal.woff") format("woff");
-      font-display: swap;
-    }
     .folio .lore-prose {
-      font-family: "Black Sails Journal", var(--ko);
-      font-size: 22px;
-      line-height: 1.48;
+      font-family: "Sails Myeongjo", serif;
+      font-size: 17px;
+      line-height: 1.9;
       letter-spacing: normal;
       word-break: keep-all;
       overflow-wrap: anywhere;
     }
     .lore-prose p{margin-bottom:27px}
     .folio .lore-prose .lore-ending {
-      font-size: 27px;
-      line-height: 1.35;
+      font-size: 21px;
+      line-height: 1.6;
       margin-top: 43px;
       text-wrap: balance;
     }
-    .lore-ending strong {font-weight: 400}
+
   }
   @media(min-width:451px) and (max-width:600px){.cover-image{transform:scale(1.75);transform-origin:left center}}
 
@@ -275,3 +270,60 @@
 #nation-record .archive-photo img {max-width:100%;height:auto}
 .country-chapter [aria-current="page"] {border-color:#e6c582;color:#fff3cf}
 @media(max-width:760px){.country-chapter .chapter-links{display:flex;overflow-x:auto;flex-wrap:nowrap}.country-chapter .chapter-links a{flex:none}}
+
+@font-face {
+  font-family: "Sails Myeongjo";
+  src: url("../assets/myeongjo-400.woff") format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sails Myeongjo";
+  src: url("../assets/myeongjo-700.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+.island.pirates {left: 21%; top: 74%}
+.island.pirates::before {content: "🏴‍☠️"; font-size: 32px}
+.island.archipelago {left: 65%; top: 83%}
+.sea-map button {min-height: 44px}
+.sea-zone small {
+  white-space: nowrap;
+  margin: 8px auto 0;
+  padding: 9px 12px;
+  color: #ffe4af;
+  background: #251e16;
+  border: 1px solid #c69b53;
+  width: fit-content;
+  font: bold clamp(13px, 3.8vw, 15px) "Sails Myeongjo", serif;
+}
+.sea-map + .nation-link {display: table; margin: 32px auto}
+#bestiary {font-family: "Sails Myeongjo", serif; word-break: keep-all}
+#bestiary .shell {max-width: 940px}
+#bestiary .section-head {padding: 15px 0 25px}
+#bestiary .view-title {font: 700 clamp(30px,6vw,52px) "Sails Myeongjo",serif; margin: 0}
+#bestiary nav, #bestiary dl {display: grid; grid-template-columns: repeat(2,1fr)}
+#bestiary nav {column-gap: 6%}
+#bestiary nav button {
+  text-align: left;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: #eac98b;
+  padding: 12px 0;
+  font-size: clamp(14px,3.8vw,19px);
+  font-weight: 700;
+}
+#bestiary nav button:hover {color: white}
+#bestiary article {scroll-margin-top: 100px; padding: 44px 0}
+#bestiary article + article {border-top: 1px solid var(--line)}
+#bestiary h2 {margin: 0 0 18px; font-size: 20px; line-height: 1.45}
+#bestiary h2 span {font: normal clamp(26px,6vw,46px) var(--serif); margin-right: 8px}
+#bestiary .zoomable-photo, #bestiary img {display: block; width: 100%; height: auto}
+#bestiary blockquote {border-left: 2px solid var(--gold); margin: 22px 0; padding-left: 15px; color: #ebca8c}
+#bestiary dl div {padding: 12px 8px}
+#bestiary dl div:nth-child(even) {border-left: 1px solid var(--line); padding-left: 16px}
+#bestiary dl div:nth-child(n+3) {border-top: 1px solid var(--line)}
+#bestiary dt {font-size: 14px; color: var(--gold)}
+#bestiary dd {margin: 4px 0 0}
+#bestiary h3 {margin: 24px 0 6px}
+#bestiary p {margin: 0; line-height: 1.95; text-wrap: pretty}

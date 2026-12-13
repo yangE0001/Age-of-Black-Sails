@@ -76,7 +76,7 @@ document.addEventListener('click', event => {
   openRecord(link.hash.slice(8));
 });
 
-const pageIds=['home','caribbean','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
+const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
 pageIds.push('record');
 history.scrollRestoration = 'manual';
@@ -436,6 +436,7 @@ viewerStage.addEventListener('touchmove', event => {
 viewerStage.addEventListener('touchend', () => { pinchStart = null; });
 viewerStage.addEventListener('touchcancel', () => { pinchStart = null; });
 makeZoomable(document.querySelector('#albion-nation .albion-banner img'));
+document.querySelectorAll('#bestiary article img').forEach(makeZoomable);
 
 /* Hash routes work on a static host, including returning to a previous page. */
 function restoreRoute() {
@@ -452,7 +453,7 @@ function restoreRoute() {
       if (entry) entry.click();
       else show('home');
     }
-    else if (['home','caribbean','factions','islands','downloads','admin'].includes(route)) show(route);
+    else if (['home','caribbean','bestiary','factions','islands','downloads','admin'].includes(route)) show(route);
     else show('home');
   } finally {
     restoringRoute = false;
