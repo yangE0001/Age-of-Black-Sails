@@ -389,3 +389,12 @@
 #downloads .nation-link{display:inline-block;margin:20px 0}
 #san-rosa footer{flex-wrap:wrap}
 #islands a[href="#san-rosa"]{display:block;color:inherit}
+
+#downloads .view-sub{font:1rem/1.85 "Sails Myeongjo",serif;word-break:keep-all;margin:14px 0}
+#downloads .nation-link{margin:6px 8px 6px 0;padding:11px 14px;font-size:.9rem}
+#downloads .bookgrid{font-family:"Sails Myeongjo",serif}
+.bookgrid .book{display:flex;flex-direction:column;border:1px solid #947950;background:#201f19;min-width:0}
+.bookgrid .book a{border:0}
+.bookgrid .read{flex:1;justify-content:space-between;word-break:keep-all}
+.bookgrid .book .save{padding:12px 18px;border-top:1px solid #645439;color:#dfc79a;font-size:.85rem;line-height:1.6}
+.bookgrid .book a:focus-visible{outline:2px solid #ffdf9a;outline-offset:-3px}
