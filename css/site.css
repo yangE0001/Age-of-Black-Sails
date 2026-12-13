@@ -398,3 +398,15 @@
 .bookgrid .read{flex:1;justify-content:space-between;word-break:keep-all}
 .bookgrid .book .save{padding:12px 18px;border-top:1px solid #645439;color:#dfc79a;font-size:.85rem;line-height:1.6}
 .bookgrid .book a:focus-visible{outline:2px solid #ffdf9a;outline-offset:-3px}
+
+.volume{border-top:1px solid #776443;font-family:"Sails Myeongjo",serif}
+.volume:last-of-type{border-bottom:1px solid #776443}
+.volume summary{cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px;padding:18px 4px;list-style:none;align-items:center}
+.volume summary::-webkit-details-marker{display:none}
+.volume summary strong{font-size:clamp(18px,3vw,23px);color:#ebd6ac}
+.volume summary small{font-size:.9rem;color:#c0b399;grid-column:1;word-break:keep-all}
+.volume summary:after{content:"+";grid-area:1/2/3/3;color:#d2ab72;font:1.65rem Georgia;padding:0 12px}
+.volume[open] summary:after{content:"−"}
+.volume[open] .bookgrid{margin-bottom:24px}
+.volume summary:hover strong,.volume[open] summary strong{color:#ffdda2}
+#downloads .bookgrid .book .save{margin-top:auto}

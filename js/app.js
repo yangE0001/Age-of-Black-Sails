@@ -389,6 +389,8 @@ function openImage(image, button) {
   if (!image.src) return;
   lastImageButton = button;
   viewerImage.alt = image.alt;
+  // The monochrome Rowena portrait uses a CSS filter on the color file.
+  viewerImage.style.filter = image.closest('#rowena') ? getComputedStyle(image).filter : '';
   document.getElementById('viewer-caption').textContent =
     image.closest('figure')?.querySelector('figcaption:not(:has(button))')?.textContent || image.alt;
   viewerImage.src = image.currentSrc || image.src;
