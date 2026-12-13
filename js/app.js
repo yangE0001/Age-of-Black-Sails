@@ -390,7 +390,7 @@ function openImage(image, button) {
   lastImageButton = button;
   viewerImage.alt = image.alt;
   document.getElementById('viewer-caption').textContent =
-    image.closest('figure')?.querySelector('figcaption')?.textContent || image.alt;
+    image.closest('figure')?.querySelector('figcaption:not(:has(button))')?.textContent || image.alt;
   viewerImage.src = image.currentSrc || image.src;
   document.getElementById('viewer-original').href = viewerImage.src;
   zoom = 1;
@@ -464,3 +464,15 @@ function restoreRoute() {
 }
 window.addEventListener('hashchange', restoreRoute);
 restoreRoute();
+
+document.querySelectorAll('.bio-head figure').forEach(figure => {
+  const image = figure.querySelector('img');
+  const buttons = figure.querySelectorAll('[data-portrait]');
+  const name = figure.closest('.bio-head').querySelector('h1').textContent;
+  buttons.forEach(button => button.addEventListener('click', () => {
+    image.src = 'assets/' + button.dataset.portrait + '.webp';
+    image.alt = name + ' ' + button.textContent;
+    image.closest('button').setAttribute('aria-label', image.alt + ' 확대 보기');
+    buttons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+  }));
+});

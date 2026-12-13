@@ -366,3 +366,13 @@
  .masthead .nav {gap:2px;flex-wrap:wrap;justify-content:space-between}
  .masthead .nav button {padding:6px 2px;letter-spacing:0}
 }
+.bio-head figcaption,.card-files div {display:flex;gap:6px;flex-wrap:wrap}
+.bio-head figcaption {padding-top:5px}
+.bio-head figcaption button,.card-files a {flex:1 0 auto;background:var(--ink);border:1px solid var(--line);color:var(--paperlight);font:700 14px "Sails Myeongjo",serif;padding:12px 5px;min-height:44px;text-align:center;cursor:pointer;text-decoration:none}
+.bio-head figcaption button[aria-pressed=true],.card-files a:hover {background:var(--paper);color:var(--ink)}
+.card-files {margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
+.card-files div {margin:10px 0}
+.card-files small {color:var(--muted);display:block}
+.bio-head img {aspect-ratio:3/4;object-fit:contain;background:var(--ink)}
+@media(max-width:540px){.masthead .nav {display:grid;grid-template-columns:repeat(3,1fr);font-size:12px}}
+@media(min-width:851px) and (max-width:1050px){.masthead .nav{gap:12px;font-size:12px}}
