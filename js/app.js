@@ -78,7 +78,7 @@ document.addEventListener('click', event => {
 
 const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
-const peoplePages = ['characters', 'killian', 'sunny', 'elwyn'];
+const peoplePages = ['characters', 'killian', 'sunny', 'elwyn', 'rowena'];
 pageIds.push('record','sirens',...peoplePages);
 history.scrollRestoration = 'manual';
 function savePosition() {
@@ -470,7 +470,7 @@ document.querySelectorAll('.bio-head figure').forEach(figure => {
   const buttons = figure.querySelectorAll('[data-portrait]');
   const name = figure.closest('.bio-head').querySelector('h1').textContent;
   buttons.forEach(button => button.addEventListener('click', () => {
-    image.src = 'assets/' + button.dataset.portrait + '.webp';
+    image.src = 'assets/' + (button.dataset.portrait === 'rowena' ? 'rowena-color' : button.dataset.portrait) + '.webp';
     image.alt = name + ' ' + button.textContent;
     image.closest('button').setAttribute('aria-label', image.alt + ' 확대 보기');
     buttons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));

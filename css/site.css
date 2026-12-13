@@ -376,4 +376,6 @@
 .bio-head img {aspect-ratio:3/4;object-fit:contain;background:var(--ink)}
 @media(max-width:540px){.masthead .nav {display:grid;grid-template-columns:repeat(3,1fr);font-size:12px}}
 @media(min-width:851px) and (max-width:1050px){.masthead .nav{gap:12px;font-size:12px}}
-@media(min-width:760px){#characters .portrait-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}}
+@media(min-width:760px){#characters .portrait-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}}
+
+.portrait-card[href="#rowena"] img,#rowena figure:has([data-portrait="rowena"][aria-pressed="true"]) img{filter:grayscale(1)}
