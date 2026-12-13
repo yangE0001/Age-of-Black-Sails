@@ -444,6 +444,7 @@ function restoreRoute() {
   restoringRoute = true;
   try {
     if (route.startsWith('record-') && records[route.slice(7)]) openRecord(route.slice(7));
+    else if (route === 'sirens') show('bestiary', {scroll:'beast-sirens', route});
     else if (route === 'atlas') show('home', {scroll:'atlas'});
     else if (route.startsWith('nation-albion-') && albionTopics[route.slice(14)]) openAlbionTopic(route.slice(14));
     else if (route.startsWith('nation-') && countries[route.slice(7)]) openNationPage(route.slice(7));
