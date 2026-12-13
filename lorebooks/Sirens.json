@@ -109,7 +109,12 @@
    "uid": 2,
    "key": [
     "scale purity",
-    "scale grading"
+    "scale grading",
+    "scale colors",
+    "scale colours",
+    "scale distribution",
+    "harmonious mixture",
+    "monochrome scales"
    ],
    "keysecondary": [],
    "comment": "scale purity",
@@ -161,7 +166,8 @@
    "key": [
     "Walking Age",
     "ancient merfolk",
-    "ancient sirens"
+    "ancient sirens",
+    "Walking Era"
    ],
    "keysecondary": [],
    "comment": "Walking Age",
@@ -580,7 +586,10 @@
    "uid": 11,
    "key": [
     "siren pod",
-    "matriarch"
+    "matriarch",
+    "siren pods",
+    "siren matriarch",
+    "siren society"
    ],
    "keysecondary": [],
    "comment": "siren pod",
