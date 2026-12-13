@@ -107,9 +107,27 @@
     .folio .section-head{padding:0 0 26px}
     .folio .section-head .small-label{font-size:12px;letter-spacing:.12em}
     .folio .section-head h2{font-style:normal;font-size:clamp(30px,8.5vw,42px);line-height:1.12;letter-spacing:-.055em}
-    .lore-prose{font-family:var(--ko);font-size:16px;line-height:1.8;letter-spacing:-.03em}
+    @font-face {
+      font-family: "Black Sails Journal";
+      src: url("../assets/journal.woff") format("woff");
+      font-display: swap;
+    }
+    .folio .lore-prose {
+      font-family: "Black Sails Journal", var(--ko);
+      font-size: 22px;
+      line-height: 1.48;
+      letter-spacing: normal;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
     .lore-prose p{margin-bottom:27px}
-    .lore-prose .lore-ending{font-size:21px;line-height:1.6;margin-top:43px}
+    .folio .lore-prose .lore-ending {
+      font-size: 27px;
+      line-height: 1.35;
+      margin-top: 43px;
+      text-wrap: balance;
+    }
+    .lore-ending strong {font-weight: 400}
   }
   @media(min-width:451px) and (max-width:600px){.cover-image{transform:scale(1.75);transform-origin:left center}}
 
