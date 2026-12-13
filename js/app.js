@@ -78,7 +78,7 @@ document.addEventListener('click', event => {
 
 const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
-const peoplePages = ['characters', 'killian', 'sunny'];
+const peoplePages = ['characters', 'killian', 'sunny', 'elwyn'];
 pageIds.push('record','sirens',...peoplePages);
 history.scrollRestoration = 'manual';
 function savePosition() {
