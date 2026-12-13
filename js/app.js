@@ -78,7 +78,7 @@ document.addEventListener('click', event => {
 
 const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
 let restoringRoute = false;
-pageIds.push('record');
+pageIds.push('record','sirens');
 history.scrollRestoration = 'manual';
 function savePosition() {
   history.replaceState({...history.state, y:window.scrollY}, '');
@@ -436,7 +436,7 @@ viewerStage.addEventListener('touchmove', event => {
 viewerStage.addEventListener('touchend', () => { pinchStart = null; });
 viewerStage.addEventListener('touchcancel', () => { pinchStart = null; });
 makeZoomable(document.querySelector('#albion-nation .albion-banner img'));
-document.querySelectorAll('#bestiary article img').forEach(makeZoomable);
+document.querySelectorAll('#bestiary article img, #sirens img').forEach(makeZoomable);
 
 /* Hash routes work on a static host, including returning to a previous page. */
 function restoreRoute() {
@@ -444,7 +444,7 @@ function restoreRoute() {
   restoringRoute = true;
   try {
     if (route.startsWith('record-') && records[route.slice(7)]) openRecord(route.slice(7));
-    else if (route === 'sirens') show('bestiary', {scroll:'beast-sirens', route});
+    else if (route === 'sirens') show('sirens');
     else if (route === 'atlas') show('home', {scroll:'atlas'});
     else if (route.startsWith('nation-albion-') && albionTopics[route.slice(14)]) openAlbionTopic(route.slice(14));
     else if (route.startsWith('nation-') && countries[route.slice(7)]) openNationPage(route.slice(7));

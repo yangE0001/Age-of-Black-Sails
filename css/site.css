@@ -297,13 +297,13 @@
   font: bold clamp(13px, 3.8vw, 15px) "Sails Myeongjo", serif;
 }
 .sea-map + .nation-link {display: table; margin: 32px auto}
-#bestiary {font-family: "Sails Myeongjo", serif; word-break: keep-all}
-#bestiary .shell {max-width: 940px}
-#bestiary .section-head {padding: 15px 0 25px}
-#bestiary .view-title {font: 700 clamp(30px,6vw,52px) "Sails Myeongjo",serif; margin: 0}
-#bestiary nav, #bestiary dl {display: grid; grid-template-columns: repeat(2,1fr)}
-#bestiary nav {column-gap: 6%}
-#bestiary nav button {
+:is(#bestiary, #sirens) {font-family: "Sails Myeongjo", serif; word-break: keep-all}
+:is(#bestiary, #sirens) .shell {max-width: 940px}
+:is(#bestiary, #sirens) .section-head {padding: 15px 0 25px}
+:is(#bestiary, #sirens) .view-title {font: 700 clamp(30px,6vw,52px) "Sails Myeongjo",serif; margin: 0}
+:is(#bestiary, #sirens) nav, :is(#bestiary, #sirens) dl {display: grid; grid-template-columns: repeat(2,1fr)}
+:is(#bestiary, #sirens) nav {column-gap: 6%}
+:is(#bestiary, #sirens) nav button {
   text-align: left;
   border: none;
   border-bottom: 1px solid var(--line);
@@ -313,17 +313,23 @@
   font-size: clamp(14px,3.8vw,19px);
   font-weight: 700;
 }
-#bestiary nav button:hover {color: white}
-#bestiary article {scroll-margin-top: 100px; padding: 44px 0}
-#bestiary article + article {border-top: 1px solid var(--line)}
-#bestiary h2 {margin: 0 0 18px; font-size: 20px; line-height: 1.45}
-#bestiary h2 span {font: normal clamp(26px,6vw,46px) var(--serif); margin-right: 8px}
-#bestiary .zoomable-photo, #bestiary img {display: block; width: 100%; height: auto}
-#bestiary blockquote {border-left: 2px solid var(--gold); margin: 22px 0; padding-left: 15px; color: #ebca8c}
-#bestiary dl div {padding: 12px 8px}
-#bestiary dl div:nth-child(even) {border-left: 1px solid var(--line); padding-left: 16px}
-#bestiary dl div:nth-child(n+3) {border-top: 1px solid var(--line)}
-#bestiary dt {font-size: 14px; color: var(--gold)}
-#bestiary dd {margin: 4px 0 0}
-#bestiary h3 {margin: 24px 0 6px}
-#bestiary p {margin: 0; line-height: 1.95; text-wrap: pretty}
+:is(#bestiary, #sirens) nav button:hover {color: white}
+:is(#bestiary, #sirens) article {scroll-margin-top: 100px; padding: 44px 0}
+:is(#bestiary, #sirens) article + article {border-top: 1px solid var(--line)}
+:is(#bestiary, #sirens) h2 {margin: 0 0 18px; font-size: 20px; line-height: 1.45}
+:is(#bestiary, #sirens) h2 span {font: normal clamp(26px,6vw,46px) var(--serif); margin-right: 8px}
+:is(#bestiary, #sirens) .zoomable-photo, :is(#bestiary, #sirens) img {display: block; width: 100%; height: auto}
+:is(#bestiary, #sirens) blockquote {border-left: 2px solid var(--gold); margin: 22px 0; padding-left: 15px; color: #ebca8c}
+:is(#bestiary, #sirens) dl div {padding: 12px 8px}
+:is(#bestiary, #sirens) dl div:nth-child(even) {border-left: 1px solid var(--line); padding-left: 16px}
+:is(#bestiary, #sirens) dl div:nth-child(n+3) {border-top: 1px solid var(--line)}
+:is(#bestiary, #sirens) dt {font-size: 14px; color: var(--gold)}
+:is(#bestiary, #sirens) dd {margin: 4px 0 0}
+:is(#bestiary, #sirens) h3 {margin: 24px 0 6px}
+:is(#bestiary, #sirens) p {margin: 0; line-height: 1.95; text-wrap: pretty}
+
+#siren-index {scroll-margin-top: 130px; margin-top: 32px}
+#sirens article {scroll-margin-top: 110px}
+#sirens p + p, #sirens .zoomable-photo + p {margin-top: 1em}
+#sirens article button.nation-link {font-size: 14px; padding: 10px 14px}
+#beast-sirens a.nation-link {display:inline-block;max-width:100%}
