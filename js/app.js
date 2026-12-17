@@ -1,4 +1,5 @@
 import './nightfall.js?v=1';
+import {flagPath,overview,recordRealm,chapter} from './realms.js?v=1';
 import {renderNation} from './nations.js?v=archive-2';
 const response = await fetch('./data/world.json').catch(() => null);
 if (!response?.ok) {
@@ -14,6 +15,7 @@ const countryNames = {albion:'ALBION EMPIRE',espada:'KINGDOM OF ESPADA',valen:'V
 function recordId(prefix) {
   return Object.keys(records).find(key => records[key].title.startsWith(prefix));
 }
+const roots=Object.fromEntries(Object.entries(countryNames).map(([id,name])=>[id,recordId(name)]));
 function openRecord(key) {
   const record = records[key];
   if (!record) return;
@@ -46,6 +48,27 @@ function openRecord(key) {
     parent.href = '#record-' + record.parent;
     parent.textContent = records[record.parent].title + ' 전체 보기';
   }
+  const view=document.getElementById('record');
+  const realm=recordRealm(key,records,roots);
+  view.querySelector('.realm-switch')?.remove();
+  view.querySelector('.realm-parent')?.remove();
+  delete view.dataset.realm;
+  article.classList.remove('realm-city');
+  if (realm) {
+    const root=records[roots[realm]];
+    const city=root.cities?.includes(key);
+    const order=city ? root.cities : (root.chapters || []);
+    if(city || !record.parent){
+      const back=document.createElement('a');
+      back.href='#nation-'+realm;
+      back.textContent=countries[realm].ko+' 전체 보기';
+      back.className='realm-parent';
+      view.querySelector('.crumb').prepend(back);
+    }
+    const paper=article.querySelector('.albion-overview-paper')||article;
+    if(paper===article) article.classList.add('realm-city');
+    chapter(view,realm,paper,record.title,order,key,openRecord,makeZoomable);
+  }
   show('record', {route:'record-' + key});
 }
 function renderProfile(host, key) {
@@ -77,10 +100,11 @@ title.textContent = codex.textContent;
 codex.replaceChildren(series, title);
 document.querySelector('#overview .bindings').prepend(codex);
 document.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#record-"]');
+  const link = event.target.closest('a[href^="#record-"],.realm-switch a,.realm-parent');
   if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  openRecord(link.hash.slice(8));
+  if (link.hash.startsWith('#nation-')) openNationPage(link.hash.slice(8));
+  else openRecord(link.hash.slice(8));
 });
 
 const pageIds=['home','caribbean','bestiary','factions','islands','country','nation-detail','nation-topic','detail','downloads','admin'];let previous='factions';
@@ -196,7 +220,11 @@ const labelPositions = {
   ashkari:[[53,52],[10,51]]
 };
 document.addEventListener('error', event => {
-  if (event.target instanceof HTMLImageElement && event.target.src.startsWith('https://www.notion.so/image/')) event.target.hidden = true;
+  if (event.target instanceof HTMLImageElement && event.target.src.startsWith('https://www.notion.so/image/')) {
+    event.target.hidden = true;
+    const wrap=event.target.closest('.zoomable-photo');
+    if(wrap) wrap.hidden=true;
+  }
 }, true);
 function openCountry(id) {
   const country = countries[id];
@@ -210,7 +238,7 @@ function openCountry(id) {
   const flag = document.getElementById('country-summary-flag');
   flag.hidden = false;
   flag.alt = country.ko + ' 국기';
-  flag.src = isAlbion ? 'assets/albion-flag.webp' : records[recordId(countryNames[id])].plate;
+  flag.src = flagPath(id);
   document.getElementById('country-summary').classList.add('has-flag');
   if (isAlbion) flag.src = document.querySelector('#albion-nation .albion-banner img').src;
   document.getElementById('country-summary-text').textContent = records[recordId(countryNames[id])]?.summary || country.summary;
@@ -276,6 +304,11 @@ function openNationPage(id) {
   cover.src = nationCoverImages[id];
   cover.alt = country.ko + ' 국가 커버 이미지';
   if (id === 'albion') loadArchiveImages(document.getElementById('albion-nation'));
+  const profile=id==='albion'?document.getElementById('albion-nation'):host;
+  overview(id,profile,makeZoomable);
+  for(const img of profile.querySelectorAll('.archive-photo img')) {
+    if(!img.closest('button,a')) makeZoomable(img);
+  }
   show('nation-detail', {route:'nation-' + id});
   document.title = country.ko + ' · AGE OF BLACK SAILS';
 }
@@ -338,6 +371,18 @@ function openAlbionTopic(key) {
     label.append(menu);
     jump.append(label);
   }
+  const topicView=document.getElementById('nation-topic');
+  const paper=topicView.querySelector('.topic-body');
+  paper.querySelectorAll(':scope > .realm-orn,:scope > .realm-title,:scope > .realm-pager').forEach(node=>node.remove());
+  const order=Object.keys(albionTopics).filter(k=>!albionTopics[k].parent || k==='treaty');
+  if (!index.querySelector('[data-albion-topic="treaty"]')){
+    const link=document.createElement('button');
+    link.dataset.albionTopic='treaty';
+    link.textContent=albionTopics.treaty.title;
+    link.classList.toggle('current',key==='treaty');
+    index.append(link);
+  }
+  chapter(topicView,'albion',paper,topic.title,order,key,openAlbionTopic,makeZoomable);
   show('nation-topic', {route:'nation-albion-' + key});
   document.title = topic.title + ' · 알비온 제국';
 }
