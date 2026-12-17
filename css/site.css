@@ -43,7 +43,7 @@
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
   /* Revised landing and archive navigation */
-  .cover-hero{height:clamp(520px,43vw,740px);position:relative;overflow:hidden;background:#080b0d}.cover-image{width:100%;height:100%;object-fit:cover;object-position:center;display:block}.cover-hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,#0c0e0e);pointer-events:none}.cover-mobile-title{display:none}.cover-scroll{position:absolute;z-index:2;bottom:28px;left:50%;transform:translateX(-50%);padding:11px 24px;border:1px solid #c6a66b;background:#0b0c0ccf;color:#eeddbc;font-size:15px;white-space:nowrap}.cover-scroll:hover{background:#4c3425}
+  .cover-hero{height:clamp(520px,43vw,740px);position:relative;overflow:hidden;background:var(--ink)}.cover-image{width:100%;height:100%;object-fit:cover;object-position:center;display:block}.cover-hero:after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(to bottom,transparent,#0c0e0e40 36%,#0c0e0ee0 88%,var(--ink));pointer-events:none}.cover-mobile-title{display:none}.cover-scroll{position:absolute;z-index:2;bottom:28px;left:50%;transform:translateX(-50%);padding:11px 24px;border:1px solid #c6a66b;background:#0b0c0ccf;color:#eeddbc;font-size:15px;white-space:nowrap}.cover-scroll:hover{background:#4c3425}
   .lore-prose{max-width:850px;margin:auto;font-size:clamp(17px,1.65vw,21px);line-height:2.15;word-break:keep-all}.lore-prose p{margin:0 0 43px}.lore-prose .lore-ending{margin:65px 0 8px;text-align:center;color:#5b3823;font-size:clamp(23px,2.3vw,32px)}.folio .section-head h2{font-size:clamp(36px,4.1vw,63px);font-style:italic}
   body.js .reveal{opacity:0;transform:translateY(27px);transition:opacity .9s ease,transform .9s ease}body.js .reveal.visible{opacity:1;transform:none}.map-stage.zoomout{animation:mapOut .62s ease-out both;transform-origin:23% 52%}@keyframes mapOut{from{transform:scale(2.25);opacity:.3}to{transform:scale(1);opacity:1}}
   .zoom-out{display:inline-flex;align-items:center;border:1px solid #bca075;background:#201b17;color:#e8d4ac;padding:9px 17px;margin:0 0 30px;font-size:14px}.zoom-out:hover{background:#58412c}
@@ -220,7 +220,12 @@
   .cover-hero {height:auto; min-height:0; padding-bottom:76px;}
   .cover-image {display:block;width:100%;height:auto;object-fit:contain;object-position:center;filter:none;transform:none;}
   .cover-hero::before {display:none;}
-  .cover-hero::after {height:74px;}
+  /* Fade the image itself, above the space reserved for the button. */
+  .cover-hero::after {display:none}
+  .cover-image {
+    -webkit-mask-image:linear-gradient(#000 69%,#000e 76%,#0006 91%,transparent 100%);
+    mask-image:linear-gradient(#000 69%,#000e 76%,#0006 91%,transparent 100%);
+  }
   .cover-mobile-title {display:none;}
   .cover-scroll {bottom:18px;}
   .city-hotspot span {width:13px;height:13px;font-size:10px;}
@@ -506,11 +511,37 @@ body:has(#characters.active) .nav [data-go="characters"] {
 }
 @media(max-width:549px) {
   body:has(#characters.active) .masthead {gap:9px;justify-content:center;padding:11px 3% 7px}
-  body:has(#characters.active) .nav {display:flex;flex-wrap:nowrap;gap:0;font-size:clamp(9px,2.65vw,12px)}
+
   #characters .shell {padding-top:24px}
   .gallery-year {font-size:12px}
   #characters .view-title {margin:5px 0 24px}
   .portrait-list {grid-template-columns:1fr;width:min(74vw,38svh,330px);min-width:220px;row-gap:52px}
   .portrait-card strong {margin-bottom:12px}
   .portrait-card::before {inset:-7% -12% 0}
+}
+
+/* Ocean ambience occupies the sixth position in the mobile navigation. */
+#sea-sound:not([hidden]) {
+  display:inline-flex;align-items:center;justify-content:center;gap:.35em;
+  font-size:.94em;letter-spacing:.03em;min-height:42px;white-space:nowrap;
+}
+#sea-sound svg {color:var(--gold);width:1.6em}
+#sea-sound span {min-width:2.1em;color:#bcab8b}
+#sea-sound[aria-pressed="true"] span,
+#sea-sound[aria-pressed="true"] svg {color:#ffda8e;text-shadow:0 0 8px #e5ae5a77}
+#sea-message:empty {display:none}
+#sea-message:not(:empty) {
+  position:absolute;right:4%;top:100%;background:var(--ink);color:var(--paperlight);
+  border:1px solid var(--line);padding:8px 15px;font-size:14px;max-width:92%;
+}
+@media (min-width:851px) and (max-width:1130px) {
+  .masthead .nav {gap:clamp(5px,1vw,11px);font-size:12px}
+  .masthead .nav button {padding-inline:3px}
+  .masthead .brand {letter-spacing:.1em;font-size:14px}
+}
+@media (max-width:540px) {
+  .masthead {row-gap:10px}
+  .masthead .nav button {min-height:42px}
+  #sea-sound:not([hidden]) {font-size:clamp(10.5px,2.95vw,12px)}
+  .cover-scroll {font:700 15px/1.6 "Sails Myeongjo",serif}
 }
