@@ -193,3 +193,116 @@ body.reader{font-family:Georgia,Sails,serif}
 .reader .watch #toggle{min-height:40px}
 @media(max-width:360px){body>.watch{gap:6px}.logotype{letter-spacing:.08em;gap:4px}.logotype svg{width:30px}.watch #sound{min-width:103px;padding-inline:6px}}
 @media(min-width:851px) and (max-width:1020px){.logotype{font-size:12px}.watch #nav{gap:1.3vw}.watch #nav a{font-size:11px;letter-spacing:.1em}}
+
+/* Interior reading edition. Keep the landing page and shared player untouched. */
+.view:not(#characters),body.reader {
+ --reading:clamp(17px,1.15vw,19px);
+ --quiet:#e2cfaf;
+ --wall:linear-gradient(#120e0cbc,#120e0cbc),url(../assets/gallery-damask.svg) center top/124px auto;
+ --page:radial-gradient(ellipse at top,#faedcf,#ecd6af 91%,#d7b984);
+ --gold:#ebc68a;
+}
+.view :is(p,li,dd,blockquote,.row-body),.reader :is(.passage,strong,.keys,.folder div){
+ word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty;letter-spacing:normal
+}
+.view :is(.view-title,.albion-heading h1,.section-head h2,article h2,article h3),.reader #heading{
+ text-wrap:balance;overflow-wrap:anywhere;line-height:1.35
+}
+.view:not(#characters) .crumb{margin-bottom:clamp(18px,2.4vw,34px);color:var(--quiet);gap:4px 10px}
+.view .crumb :is(button,a){color:#f0cd92;text-decoration:underline;text-underline-offset:5px;text-decoration-color:#ac8756;padding:9px 0}
+.view .view-sub,.view .albion-lead{max-width:39em;color:var(--quiet);font-size:var(--reading);line-height:1.85}
+.view .small-label{line-height:1.7;letter-spacing:.12em}
+.view :is(.archive-text,.record-body,.country-summary,.detail,.albion-feature,.list-paper){color:#302113}
+.view :is(.archive-text,.record-body,.country-summary,.detail,.albion-feature) :is(p,li),.people article p,:is(#bestiary,#sirens) article p{
+ font-size:var(--reading);line-height:1.98
+}
+.view :is(.archive-text,.record-body,.detail) > :is(p,ul,ol,blockquote){max-width:43em;margin-inline:auto}
+.view :is(.archive-text,.record-body) > :is(h2,h3):first-child{margin-top:0}
+.view :is(.archive-text,.record-body) h2{
+ color:#533015;border-bottom:3px double #a48557;padding-bottom:.42em;
+ font-size:clamp(23px,2.1vw,31px);margin-bottom:.85em
+}
+.view :is(.archive-text,.record-body) h3{font-size:clamp(20px,1.6vw,24px);color:#633915}
+.view :is(.archive-text,.record-body) blockquote{background:#81511d10;border-left:3px solid #936632;padding:.8em 1em}
+.view .archive-table :is(td,th){padding:.75em;line-height:1.7}
+.view .albion-index :is(button,a),.view .profile-reader .chapter-links a{
+ font-size:16px;line-height:1.6;padding:12px 8px;min-height:46px
+}
+.view .albion-index button.current,.view .profile-reader .chapter-links a[aria-current=page]{
+ color:#ffdd99;background:#50371f;box-shadow:inset 3px 0 #e3b871
+}
+.view .albion-feature h3{line-height:1.45}
+.view .albion-facts dt{color:#ecc786}
+.view .albion-facts dd{line-height:1.65}
+.view .list-paper .list-row{padding-block:22px;border-color:#ae8b5a}
+.view .list-paper .row-body p,.view .list-paper .row-body small{font-size:16px;line-height:1.8;color:#4e3925}
+.view .list-paper .list-row:hover{background:#fff5dd70;color:#352312}
+.view .list-paper .note{color:#62401f;line-height:1.6}
+#caribbean .sea-map .island{font-size:16px;font-weight:700;min-height:46px}
+#caribbean .sea-zone small{font-weight:700}
+#characters .portrait-card small{font-size:15px;line-height:1.75;color:#f1d9b5}
+#characters .gallery-link{display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:6px;text-decoration-color:#b9955a}
+.people:not(#characters) article,:is(#bestiary,#sirens) article{
+ max-width:42rem;margin-inline:auto;color:#f4e6cf
+}
+.people:not(#characters) article section{margin:2.4em 0}
+.people article h2,:is(#bestiary,#sirens) article h2{font-size:clamp(22px,2.2vw,29px);line-height:1.5;color:#f4d49e;margin-bottom:.85em}
+.people article h2 i{font:italic 1.12em Georgia,serif;color:#e0b26d}
+.people article em{font-size:.94em;color:#dec9aa}
+.people article blockquote,:is(#bestiary,#sirens) article blockquote{
+ background:linear-gradient(90deg,#56381873,transparent);padding:.85em 1em;
+ border-left:3px solid #dcb273;color:#ffe0a6;margin:1.4em 0;line-height:1.9
+}
+:is(#bestiary,#sirens) article p+p{margin-top:1em}
+:is(#bestiary,#sirens) article dl{margin:1.6em 0;background:#100b08}
+:is(#bestiary,#sirens) article dl div{padding:13px 16px}
+:is(#bestiary,#sirens) article dd{line-height:1.75}
+:is(#bestiary,#sirens,.people) nav[aria-label],.people nav{
+ background:#1c130e;border-block:3px double #927043;column-gap:24px
+}
+:is(#bestiary,#sirens,.people) nav button{
+ font:700 16px/1.65 var(--ko);padding:14px 4px;min-height:48px;
+ border-color:#61492f;color:#f2ddb7;word-break:keep-all;overflow-wrap:anywhere
+}
+:is(#bestiary,#sirens,.people) nav button:hover{background:#382718;color:#ffe1a4}
+#downloads .volume summary small,#downloads .bookgrid small,.reader .folder div,.reader .keys,.reader #mode-note{
+ color:#e0cfb5;font-size:15px;line-height:1.75
+}
+#downloads .bookgrid .save{font-size:15px;min-height:46px;background:#100b0877}
+#downloads .volume[open] summary strong{color:#ffe0a5}
+.reader #list details{padding-inline:clamp(12px,3vw,28px)}
+.reader #list details[open]{background:#1b130f;border-left:3px solid #cca261}
+.reader #list summary strong{font-size:clamp(18px,1.5vw,22px);line-height:1.65}
+.reader #list article{border:0;padding:0;max-width:43rem;margin:0 auto 1.8em}
+.reader #list .passage{font-size:var(--reading);line-height:1.9;color:#f4e8d4}
+.reader #list .passage[lang=en]{font-family:Georgia,serif;word-break:normal;line-height:1.75}
+.reader #list .lang-title,.reader #list summary small{font-size:14px;color:#efc784}
+.reader #list .keys{word-break:normal}
+.reader #list .folder{background:linear-gradient(105deg,#382418,#1b130e)}
+@media(min-width:851px){
+ .view .albion-index:not(.chapter-links){max-height:calc(100dvh - var(--bar) - 36px);overflow:auto}
+ .view .albion-overview-paper,.view .record-body:not(.profile-reader){padding-inline:clamp(34px,4vw,66px)}
+}
+@media(max-width:700px){
+ .view:not(#characters)>.shell{padding-inline:clamp(16px,4.8vw,26px)}
+ .view :is(.record-body:not(.profile-reader),.country-summary,.detail,.albion-overview-paper,.albion-feature){padding:25px 19px;outline-offset:-6px}
+ .view .albion-overview-paper .archive-text{padding:0}
+ .view .view-sub{margin:10px 0 20px;line-height:1.8;font-size:16px}
+ .view .crumb{font-size:14px;line-height:1.45;padding-bottom:7px}
+ .view .small-label{font-size:13px;letter-spacing:.07em}
+ .view .list-paper{padding:19px 15px}
+ .view .list-paper .list-row{padding-block:17px}
+ :is(#bestiary,#sirens,.people) nav button{font-size:15px;padding:12px 2px}
+ :is(#bestiary,#sirens,.people) nav{column-gap:14px;padding-inline:10px}
+ :is(#bestiary,#sirens) article{padding:32px 0}
+ .reader #tabs button{min-height:46px;font-size:15px}
+ .reader .controls input{font-size:17px}
+ #downloads .volume summary small{font-size:14px}
+}
+@media(max-width:440px){
+ :is(#bestiary,#sirens) article dl{grid-template-columns:1fr}
+ :is(#bestiary,#sirens) article dl div:nth-child(n){display:grid;grid-template-columns:5em minmax(0,1fr);gap:8px;padding:11px 10px;border-left:0;align-items:baseline}
+ :is(#bestiary,#sirens) article dl div+div{border-top:1px solid #685235}
+ :is(#bestiary,#sirens) article dd{margin:0}
+ .people:not(#characters) nav{grid-template-columns:1fr}
+}
