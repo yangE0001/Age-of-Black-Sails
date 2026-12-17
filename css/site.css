@@ -545,3 +545,10 @@ body:has(#characters.active) .nav [data-go="characters"] {
   #sea-sound:not([hidden]) {font-size:clamp(10.5px,2.95vw,12px)}
   .cover-scroll {font:700 15px/1.6 "Sails Myeongjo",serif}
 }
+
+/* One shared gap between the last overview link and the atlas heading. */
+#overview {padding-bottom:0}
+#overview .port-entry {margin-bottom:0}
+#atlas {padding-top:clamp(40px,6vw,72px)}
+#atlas .section-head {padding:0 5vw clamp(26px,4vw,45px)}
+#atlas .lede {word-break:keep-all;text-wrap:balance}
