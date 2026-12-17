@@ -1,3 +1,4 @@
+import './nightfall.js?v=1';
 import {renderNation} from './nations.js?v=archive-2';
 const response = await fetch('./data/world.json').catch(() => null);
 if (!response?.ok) {
@@ -68,7 +69,13 @@ function recordLink(key, label) {
   link.textContent = label;
   return link;
 }
-document.querySelector('#overview .folio').after(recordLink(rootRecord, '세계관 설정집 전체 보기'));
+const codex = recordLink(rootRecord, '세계관 설정집 전체 보기');
+const series = document.createElement('small');
+series.textContent = 'THE CODEX · 항해 기록';
+const title = document.createElement('strong');
+title.textContent = codex.textContent;
+codex.replaceChildren(series, title);
+document.querySelector('#overview .bindings').prepend(codex);
 document.addEventListener('click', event => {
   const link = event.target.closest('a[href^="#record-"]');
   if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -112,6 +119,14 @@ function show(id,opts={}) {
     el.classList.toggle('active', key === id);
     if (key === 'home') el.style.display = id === 'home' ? '' : 'none';
   }
+  const area = peoplePages.includes(id) && id !== 'san-rosa' ? 'characters'
+    : ['caribbean','islands','factions','bestiary','sirens','detail'].includes(id) ? 'caribbean'
+    : id === 'downloads' ? 'downloads'
+    : route === 'home' || id === 'record' ? 'home' : 'atlas';
+  document.querySelectorAll('#nav a').forEach(link => {
+    if (link.hash === '#' + area) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
   const saved = restoringRoute ? positions.get(history.state?.entry) ?? history.state?.y : routePositions.get('#' + route);
   departing = null;
   if (saved == null && opts.scroll) document.getElementById(opts.scroll)?.scrollIntoView({behavior:'instant'});
